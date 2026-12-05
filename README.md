@@ -1,0 +1,12 @@
+# Statistics of Financial Markets · Sixth edition · Python QuantLets
+
+Python QuantLets for *Statistics of Financial Markets: An Introduction*, sixth edition, by Jürgen Franke, Wolfgang K. Härdle, Christian M. Hafner and Daniel Traian Pele.
+
+Each chapter folder contains self-contained QuantLets (code, `Metainfo.txt`, `observations.csv`, `requirements.txt`, tables and figures) and a `reproduce.py` that regenerates every figure and the numbers quoted in the book. All computations run offline from the included data snapshots.
+
+| Folder | Chapter |
+| --- | --- |
+| [Ch01](Ch01/) | 1 · Derivatives |
+| [Ch02](Ch02/) | 2 · Introduction to Option Management |
+
+QuantLets of the earlier editions are in [QuantLet/SFE](https://github.com/QuantLet/SFE).
