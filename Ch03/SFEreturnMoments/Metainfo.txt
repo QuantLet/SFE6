@@ -1,0 +1,17 @@
+Name of QuantLet: SFEreturnMoments
+Published in: "Statistics of Financial Markets"
+Description: "Estimates mean, volatility, skewness and kurtosis of daily and monthly S&P 500 log returns from January 2017 to November 2026 and compares the daily histogram with the normal density."
+Keywords: "skewness, kurtosis, heavy tails, S&P 500, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-06"
+Datafile: observations.csv
+Input: "SP500. Daily S&P 500 closes from FRED, Federal Reserve Bank of St. Louis; monthly returns use the last close of each month."
+Data source:
+  - https://fred.stlouisfed.org/series/SP500
+Code: SFEreturnMoments.py
+Output:
+  - SFEreturnMoments.csv
+  - SFEreturnMoments_summary.csv
+  - SFEreturnMoments.png
+  - SFEreturnMoments.pdf
+Example: "Install requirements.txt and run python SFEreturnMoments.py from this folder. The script uses the included observations and regenerates the listed outputs."

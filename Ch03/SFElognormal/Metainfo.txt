@@ -1,0 +1,18 @@
+Name of QuantLet: SFElognormal
+Published in: "Statistics of Financial Markets"
+Description: "Computes the lognormal distribution of the Amazon price at the 25 November 2026 expiry under the Black-Scholes model and compares it with a normal law with the same mean and variance."
+Keywords: "lognormal distribution, normal distribution, quantile, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-06"
+Datafile: observations.csv
+Input: "AMZN.US, SVENY01. EODHD unadjusted Amazon closes and the Federal Reserve one-year zero yield. Volatility is the 60-return historical estimate on 27 August 2026; time to expiry is actual/365."
+Data source:
+  - https://eodhd.com/financial-apis/api-for-historical-data-and-volumes
+  - https://www.federalreserve.gov/data/nominal-yield-curve.htm
+Code: SFElognormal.py
+Output:
+  - SFElognormal.csv
+  - SFElognormal_summary.csv
+  - SFElognormal.png
+  - SFElognormal.pdf
+Example: "Install requirements.txt and run python SFElognormal.py from this folder. The script uses the included observations and regenerates the listed outputs."
