@@ -14,4 +14,6 @@ Output:
   - SFEforwardFX_invoice.csv
   - SFEforwardFX.png
   - SFEforwardFX.pdf
+  - SFEforwardFXScheme.png
+  - SFEforwardFXScheme.pdf
 Example: "Install requirements.txt and run python SFEforwardFX.py from this folder. The script uses the included observations and regenerates the listed outputs."

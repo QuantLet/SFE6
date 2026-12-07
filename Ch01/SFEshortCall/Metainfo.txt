@@ -18,4 +18,8 @@ Output:
   - SFEshortCallPayoff.pdf
   - SFEshortCallProfit.png
   - SFEshortCallProfit.pdf
+  - SFEshortCallPayoffScheme.png
+  - SFEshortCallPayoffScheme.pdf
+  - SFEshortCallProfitScheme.png
+  - SFEshortCallProfitScheme.pdf
 Example: "Install requirements.txt and run python SFEshortCall.py from this folder. The script uses the included observations and regenerates the listed outputs."

@@ -20,16 +20,44 @@ def write_csv(name, header, values):
         writer.writerow(header)
         writer.writerows(values)
 
-def axes(xlabel, ylabel):
+
+FIGSIZE = (5.5, 3.29)
+# Panels (a) and (b) share the figure size and the axes frame, so they align when stacked.
+FRAME = (0.16, 0.25, 0.80, 0.71)
+
+def figure():
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    plt.rcParams.update({"font.size": 9, "pdf.fonttype": 42})
-    fig, ax = plt.subplots(figsize=(5.5, 3.29), layout="constrained")
+    plt.rcParams.update({"font.size": 9, "pdf.fonttype": 42, "mathtext.fontset": "cm"})
+    fig = plt.figure(figsize=FIGSIZE)
+    return fig, fig.add_axes(FRAME)
+
+def axes(xlabel, ylabel):
+    fig, ax = figure()
     ax.set(xlabel=xlabel, ylabel=ylabel)
     ax.spines[["top", "right"]].set_visible(False)
     ax.axhline(0, color="0.6", linewidth=.7)
     return fig, ax
+
+def legend(fig):
+    fig.legend(loc="lower center", bbox_to_anchor=(0.5, 0.0), ncols=3, frameon=False, fontsize=8)
+
+def scheme(name, ylabel, xmax, ylim, lines, labels):
+    """Panel (a): the textbook diagram, drawn in the frame of panel (b)."""
+    fig, ax = figure()
+    ax.axis("off")
+    ax.set(xlim=(10, xmax), ylim=ylim)
+    arrow = dict(arrowstyle="-|>", lw=.8, color="black", shrinkA=0, shrinkB=0)
+    ax.annotate("", xy=(xmax - 4, 60), xytext=(10, 60), arrowprops=arrow)
+    ax.annotate("", xy=(10, ylim[1] - 2), xytext=(10, ylim[0]), arrowprops=arrow)
+    ax.text(xmax - 3, 60, "$S_T$", va="center", fontsize=11)
+    ax.text(10, ylim[1] - 1, ylabel, ha="center", va="bottom", fontsize=10)
+    for xs, ys, style in lines:
+        ax.plot(xs, ys, style, color="black", lw=1.3 if style == "-" else 1.1)
+    for x, y, text, kw in labels:
+        ax.text(x, y, text, **{"ha": "center", "va": "center", "fontsize": 10, **kw})
+    save(fig, name)
 
 def save(fig, name):
     import matplotlib.pyplot as plt
@@ -61,8 +89,11 @@ def main():
     ax.plot(grid, values, label="Long EUR", color="#0057D9")
     ax.plot(grid, -values, "--", label="Short EUR", color="#E84A00")
     ax.scatter(float(spot), float(pnl)/1000, s=26, color="#BA007C", zorder=3, label="Observed close, 25 Nov 2026")
-    fig.legend(loc="outside lower center", ncols=3, frameon=False, fontsize=8)
+    legend(fig)
     save(fig, "SFEforwardFX")
+    scheme("SFEforwardFXScheme", "Payoff", 95, (30, 90),
+           [((22, 74), (34, 86), "-"), ((24, 74), (84, 34), "-")],
+           [(48, 56, "$K$", {}), (70, 72, "Long position", {"fontsize": 9}), (77, 41, "Short position", {"fontsize": 9})])
     return pnl
 
 if __name__ == "__main__":

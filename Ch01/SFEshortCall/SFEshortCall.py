@@ -38,16 +38,44 @@ K = 5 * round(S0 / 5)
 LOW, HIGH = K - 20, K + 20
 GROWTH = math.exp(RATE * T)
 
-def axes(xlabel, ylabel):
+
+FIGSIZE = (5.5, 3.29)
+# Panels (a) and (b) share the figure size and the axes frame, so they align when stacked.
+FRAME = (0.16, 0.25, 0.80, 0.71)
+
+def figure():
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    plt.rcParams.update({"font.size": 9, "pdf.fonttype": 42})
-    fig, ax = plt.subplots(figsize=(5.5, 3.29), layout="constrained")
+    plt.rcParams.update({"font.size": 9, "pdf.fonttype": 42, "mathtext.fontset": "cm"})
+    fig = plt.figure(figsize=FIGSIZE)
+    return fig, fig.add_axes(FRAME)
+
+def axes(xlabel, ylabel):
+    fig, ax = figure()
     ax.set(xlabel=xlabel, ylabel=ylabel)
     ax.spines[["top", "right"]].set_visible(False)
     ax.axhline(0, color="0.6", linewidth=.7)
     return fig, ax
+
+def legend(fig):
+    fig.legend(loc="lower center", bbox_to_anchor=(0.5, 0.0), ncols=3, frameon=False, fontsize=8)
+
+def scheme(name, ylabel, xmax, ylim, lines, labels):
+    """Panel (a): the textbook diagram, drawn in the frame of panel (b)."""
+    fig, ax = figure()
+    ax.axis("off")
+    ax.set(xlim=(10, xmax), ylim=ylim)
+    arrow = dict(arrowstyle="-|>", lw=.8, color="black", shrinkA=0, shrinkB=0)
+    ax.annotate("", xy=(xmax - 4, 60), xytext=(10, 60), arrowprops=arrow)
+    ax.annotate("", xy=(10, ylim[1] - 2), xytext=(10, ylim[0]), arrowprops=arrow)
+    ax.text(xmax - 3, 60, "$S_T$", va="center", fontsize=11)
+    ax.text(10, ylim[1] - 1, ylabel, ha="center", va="bottom", fontsize=10)
+    for xs, ys, style in lines:
+        ax.plot(xs, ys, style, color="black", lw=1.3 if style == "-" else 1.1)
+    for x, y, text, kw in labels:
+        ax.text(x, y, text, **{"ha": "center", "va": "center", "fontsize": 10, **kw})
+    save(fig, name)
 
 def save(fig, name):
     import matplotlib.pyplot as plt
@@ -98,8 +126,14 @@ def run(name, legs):
         for strike in strikes:
             ax.axvline(strike, color="0.7", ls=":", lw=.7)
         ax.scatter([ST], [actual], color="#BA007C", s=24, zorder=3, label="Observed close, 25 Nov 2026")
-        fig.legend(loc="outside lower center", ncols=3, frameon=False, fontsize=8)
+        legend(fig)
         save(fig, name + panel)
+    scheme(name + "PayoffScheme", "Payoff", 95, (30, 90),
+           [((10, 48, 78), (60, 60, 30), "-")],
+           [(48, 63.5, "$K$", {}), (84, 36, r"$\min\{K-S_T,0\}$", {})])
+    scheme(name + "ProfitScheme", "Profit", 95, (30, 90),
+           [((10, 48, 78), (65, 65, 35), "-"), ((9, 11), (65, 65), "-")],
+           [(48, 56.5, "$K$", {}), (6, 65, "$C_0$", {"ha": "right"})])
     write_csv(name + "_summary", ["initial_cost_USD", "terminal_payoff_USD", "terminal_profit_USD"],
               [[cost, realized, net]])
     return {"initial_cost": cost, "terminal_payoff": float(realized), "terminal_profit": float(net)}

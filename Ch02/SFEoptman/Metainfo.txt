@@ -15,4 +15,6 @@ Output:
   - SFEoptman_summary.csv
   - SFEoptman.png
   - SFEoptman.pdf
+  - SFEoptmanScheme.png
+  - SFEoptmanScheme.pdf
 Example: "Install requirements.txt and run python SFEoptman.py from this folder. The script uses the included observations and regenerates the listed outputs."

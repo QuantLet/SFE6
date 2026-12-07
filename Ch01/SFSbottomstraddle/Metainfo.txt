@@ -18,4 +18,6 @@ Output:
   - SFSbottomstraddle_summary.csv
   - SFSbottomstraddle.png
   - SFSbottomstraddle.pdf
+  - SFSbottomstraddleScheme.png
+  - SFSbottomstraddleScheme.pdf
 Example: "Install requirements.txt and run python SFSbottomstraddle.py from this folder. The script uses the included observations and regenerates the listed outputs."
