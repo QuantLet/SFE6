@@ -41,7 +41,7 @@ def axes(xlabel, ylabel):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     plt.rcParams.update({"font.size": 9, "pdf.fonttype": 42})
-    fig, ax = plt.subplots(figsize=(5.5, 2.95), layout="constrained")
+    fig, ax = plt.subplots(figsize=(5.5, 4.33), layout="constrained")
     ax.set(xlabel=xlabel, ylabel=ylabel)
     ax.spines[["top", "right"]].set_visible(False)
     return fig, ax
