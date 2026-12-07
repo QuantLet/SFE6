@@ -97,7 +97,7 @@ def run(name, legs):
     ax.plot(grid, profit, "--", color="#E84A00", label="Profit at expiry")
     for strike in strikes:
         ax.axvline(strike, color="0.7", ls=":", lw=.7)
-    ax.scatter([ST], [realized], color="#BA007C", s=24, zorder=3, label="Observed close, 25 Nov")
+    ax.scatter([ST], [realized], color="#BA007C", s=24, zorder=3, label="Observed close, 25 Nov 2026")
     break_even = np.array([K - GROWTH*cost, K + GROWTH*cost])
     _, at_break_even, _ = calculate(legs, break_even)
     np.testing.assert_allclose(at_break_even, 0, atol=1e-10)

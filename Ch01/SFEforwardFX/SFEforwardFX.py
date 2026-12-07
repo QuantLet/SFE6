@@ -60,7 +60,7 @@ def main():
     fig, ax = axes("EUR/USD at expiry (USD per EUR)", "Payoff (USD thousands)")
     ax.plot(grid, values, label="Long EUR", color="#0057D9")
     ax.plot(grid, -values, "--", label="Short EUR", color="#E84A00")
-    ax.scatter(float(spot), float(pnl)/1000, s=26, color="#BA007C", zorder=3, label="Observed close, 25 Nov")
+    ax.scatter(float(spot), float(pnl)/1000, s=26, color="#BA007C", zorder=3, label="Observed close, 25 Nov 2026")
     fig.legend(loc="outside lower center", ncols=3, frameon=False, fontsize=8)
     save(fig, "SFEforwardFX")
     return pnl

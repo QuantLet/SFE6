@@ -82,7 +82,7 @@ def main():
     ax.plot(grid, np.maximum(grid - K, 0), color="#0057D9", label="Call payoff")
     ax.plot(grid, shares * grid + bond_face, "--", color="#E84A00", label="Hedge portfolio")
     ax.scatter([down, up], [c_down, c_up], color="0.2", s=18, zorder=3, label="Model states")
-    ax.scatter([ST], [result["replica_at_close"]], color="#BA007C", s=24, zorder=3, label="Observed close, 25 Nov")
+    ax.scatter([ST], [result["replica_at_close"]], color="#BA007C", s=24, zorder=3, label="Observed close, 25 Nov 2026")
     fig.legend(loc="outside lower center", ncols=4, frameon=False, fontsize=8)
     save(fig, "SFEbinaryOnePeriod")
     return result

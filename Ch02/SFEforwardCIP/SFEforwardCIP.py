@@ -70,7 +70,7 @@ def main():
     fig, ax = axes("Days to delivery from 27 Aug 2026", "USD per EUR")
     ax.plot(days, forward(days / 365), color="#0057D9", label="Forward price $S_t e^{(r-d)\\tau}$")
     ax.axhline(DELIVERY, color="#E84A00", ls="--", lw=1, label="Delivery rate 1.17")
-    ax.scatter([DAYS], [SPOT_END], color="#BA007C", s=24, zorder=3, label="Observed close, 25 Nov")
+    ax.scatter([DAYS], [SPOT_END], color="#BA007C", s=24, zorder=3, label="Observed close, 25 Nov 2026")
     ax.axvline(DAYS, color="0.7", ls=":", lw=.7)
     fig.legend(loc="outside lower center", ncols=3, frameon=False, fontsize=8)
     save(fig, "SFEforwardCIP")

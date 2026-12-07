@@ -88,7 +88,7 @@ def main():
     ax.axhline(FLOOR / 1000, color="0.6", lw=.7)
     ax.axvline(K, color="0.7", ls=":", lw=.7)
     ax.scatter([ST, ST], [result["uninsured_end"] / 1000, result["insured_end"] / 1000],
-               color="#BA007C", s=24, zorder=3, label="Observed close, 25 Nov")
+               color="#BA007C", s=24, zorder=3, label="Observed close, 25 Nov 2026")
     fig.legend(loc="outside lower center", ncols=3, frameon=False, fontsize=8)
     save(fig, "SFEoptman")
     return result

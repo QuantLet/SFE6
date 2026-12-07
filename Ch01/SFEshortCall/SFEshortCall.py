@@ -97,7 +97,7 @@ def run(name, legs):
         ax.plot(grid, values, color="#0057D9", label=panel)
         for strike in strikes:
             ax.axvline(strike, color="0.7", ls=":", lw=.7)
-        ax.scatter([ST], [actual], color="#BA007C", s=24, zorder=3, label="Observed close, 25 Nov")
+        ax.scatter([ST], [actual], color="#BA007C", s=24, zorder=3, label="Observed close, 25 Nov 2026")
         fig.legend(loc="outside lower center", ncols=3, frameon=False, fontsize=8)
         save(fig, name + panel)
     write_csv(name + "_summary", ["initial_cost_USD", "terminal_payoff_USD", "terminal_profit_USD"],
