@@ -8,7 +8,7 @@ Figures follow the Chapter 1 style: transparent background, frameless legend cen
 
 The Amazon examples keep the case of Chapters 1 and 2: inception on 27 August 2026, expiry on 25 November 2026, 90 calendar days later, unadjusted EODHD closes for AMZN.US, and the one-year continuously compounded US Treasury zero yield SVENY01 at inception. The volatility is the 60-return historical estimate of Chapter 1 (sample standard deviation, 252 trading days), and the price at expiry follows the lognormal law of the Black–Scholes model with drift equal to the interest rate. The binomial trees use the Cox–Ross–Rubinstein factors $u=e^{\sigma\sqrt{\Delta t}}$, $d=1/u$.
 
-The return examples use daily S&P 500 closes from [FRED](https://fred.stlouisfed.org/series/SP500), 30 December 2016 to 25 November 2026, and the Amazon closes of the case. Monthly returns use the last close of each month. Moments use the estimators of Section 3.3, with divisor $n$. The snapshot was retrieved on 6 December 2026.
+The return examples use daily S&P 500 closes from [FRED](https://fred.stlouisfed.org/series/SP500), 30 December 2016 to 25 November 2026, and the Amazon closes of the case. Example 3.1 uses daily DAX closes (GDAXI.INDX) from EODHD, December 2005 to November 2026, retrieved on 7 December 2026. Exercise 3.4 uses the noon buying rates in New York for the euro and the pound ([DEXUSEU](https://fred.stlouisfed.org/series/DEXUSEU), [DEXUSUK](https://fred.stlouisfed.org/series/DEXUSUK)), 30 December 2016 to 23 November 2026. Monthly returns use the last close of each month. Moments use the estimators of Section 3.3, with divisor $n$. The snapshot was retrieved on 6 December 2026.
 
 ## QuantLets
 
@@ -19,7 +19,9 @@ The return examples use daily S&P 500 closes from [FRED](https://fred.stlouisfed
 | [SFEclt](SFEclt/) | Binomial call price converging to the Black–Scholes price |
 | [SFEreturnMoments](SFEreturnMoments/) | Skewness and kurtosis of daily and monthly S&P 500 returns, Section 3.3 |
 | [SFEcorr](SFEcorr/) | Covariance and correlation of Amazon and S&P 500 returns, Section 3.4 |
+| [SFEsumm](SFEsumm/) | Volatility, skewness and kurtosis of monthly DAX returns, Example 3.1 |
+| [SFEfxReturns](SFEfxReturns/) | Daily EUR/USD and GBP/USD returns, figure of Exercise 3.4 |
 
 ## Checking answers
 
-The reproduction script checks that the lognormal density integrates to one and has the forward price as its mean, that the tree reproduces the forward price, that the binomial probabilities have mean $np$ and variance $np(1-p)$, that the one-step tree gives the Chapter 2 binary-model price USD 29.03 and that 500 steps come within five cents of the Black–Scholes price, that daily returns have a larger kurtosis than monthly returns, and that the variance of a sum equals the sum of the variances plus twice the covariance.
+The reproduction script checks that the lognormal density integrates to one and has the forward price as its mean, that the tree reproduces the forward price, that the binomial probabilities have mean $np$ and variance $np(1-p)$, that the one-step tree gives the Chapter 2 binary-model price USD 29.03 and that 500 steps come within five cents of the Black–Scholes price, that daily returns have a larger kurtosis than monthly returns, that monthly DAX returns have a kurtosis above 3, and that the variance of a sum equals the sum of the variances plus twice the covariance.

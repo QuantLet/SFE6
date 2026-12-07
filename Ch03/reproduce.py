@@ -1,4 +1,4 @@
-"""Regenerate Chapter 3 from its five independently runnable QuantLets."""
+"""Regenerate Chapter 3 from its seven independently runnable QuantLets."""
 import runpy
 from pathlib import Path
 
@@ -21,6 +21,10 @@ def main():
     clt = load_quantlet("SFEclt")["main"]()
     moments = load_quantlet("SFEreturnMoments")["main"]()
     corr = load_quantlet("SFEcorr")["main"]()
+    fx = load_quantlet("SFEfxReturns")["main"]()
+    dax = load_quantlet("SFEsumm")["main"]()
+    # Monthly DAX returns are heavy-tailed, as in the fifth edition (kurtosis above 3).
+    assert dax["kurtosis"] > 3 and dax["worst_month"] == "2011-08"
 
     # The tree and the lognormal law share the mean of S_T, the forward price of Chapter 2.
     assert abs(lognormal["mean"] - package["S0"] * 2.718281828459045 ** (package["RATE"] * package["T"])) < 1e-6
@@ -59,10 +63,14 @@ def main():
         "CorrVarB": number(1e4 * corr["var_spx"]), "CorrCov": number(1e4 * corr["cov"]),
         "CorrVarSum": number(1e4 * corr["var_sum"]), "CorrVarIndep": number(1e4 * corr["var_sum_if_independent"]),
         "CorrBeta": number(corr["beta"]),
+        "FxN": number(fx["n"], 0),
+        "DaxN": str(dax["n"]), "DaxSd": number(dax["sd"], 3), "DaxVol": number(dax["annual_vol"], 3),
+        "DaxKurt": number(dax["kurtosis"], 3), "DaxSkew": number(dax["skewness"]),
+        "DaxWorstPct": number(100 * dax["worst_return"], 1),
     }
     lines = [r"\newcommand{\ChThree" + key + "}{" + value + "}" for key, value in values.items()]
     (ROOT / "chapter_values.tex").write_text("\n".join(lines) + "\n")
-    print("Reproduced five QuantLets and verified the Chapter 3 distribution, moment and correlation results.")
+    print("Reproduced seven QuantLets and verified the Chapter 3 distribution, moment and correlation results.")
 
 
 if __name__ == "__main__":

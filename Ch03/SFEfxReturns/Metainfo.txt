@@ -1,0 +1,17 @@
+Name of QuantLet: SFEfxReturns
+Published in: "Statistics of Financial Markets"
+Description: "Plots the daily log returns of the EUR/USD and GBP/USD exchange rates from January 2017 to November 2026 for Exercise 3.4."
+Keywords: "exchange rates, log returns, time series plot, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-06"
+Datafile: observations.csv
+Input: "DEXUSEU, DEXUSUK. Noon buying rates in New York (H.10) from FRED, Federal Reserve Bank of St. Louis."
+Data source:
+  - https://fred.stlouisfed.org/series/DEXUSEU
+  - https://fred.stlouisfed.org/series/DEXUSUK
+Code: SFEfxReturns.py
+Output:
+  - SFEfxReturns.csv
+  - SFEfxReturns.png
+  - SFEfxReturns.pdf
+Example: "Install requirements.txt and run python SFEfxReturns.py from this folder. The script uses the included observations and regenerates the listed outputs."
