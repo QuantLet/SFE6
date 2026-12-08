@@ -15,7 +15,9 @@ def load_quantlet(name):
 
 
 def main():
-    fx_gain = load_quantlet("SFEforwardFX")["main"]()
+    fx = load_quantlet("SFEforwardFX")
+    fx_gain = fx["main"]()
+    close = fx["closeout"]()
     terminal = load_quantlet("SFEcompounding")["main"]()
     strategies = {name: load_quantlet(name) for name in STRATEGIES}
     short = strategies["SFEshortCall"]
@@ -51,7 +53,10 @@ def main():
               "CallCost": call, "PutCost": put, "CallCarried": growth*call, "BreakEvenCall": k+growth*call,
               "StraddleDebit": straddle["initial_cost"]*growth, "StraddleProfit": straddle["terminal_profit"],
               "StraddlePayoff": straddle["terminal_payoff"], "FXLoss": abs(float(fx_gain)),
-              "ShortSharesGain": 1000*(s0-st)}
+              "ShortSharesGain": 1000*(s0-st),
+              "CloseSpot": close["spot"], "CloseRusd": 100*close["r_usd"], "CloseReur": 100*close["r_eur"],
+              "CloseDays": close["days"], "CloseFwd": close["forward"], "CloseUpfront": close["upfront"],
+              "CloseLocked": -close["locked"]}
     values["StraddleLower"] = k - values["StraddleDebit"]
     values["StraddleUpper"] = k + values["StraddleDebit"]
     for suffix, strike in (("Low", low), ("High", high)):
@@ -59,8 +64,10 @@ def main():
         values["Put" + suffix] = short["premium"]("put", strike)
     lines = []
     for key, value in values.items():
-        digits = 4 if key in ("RatePct", "AnnualPct") else 2
-        lines.append(r"\newcommand{\Ch" + key + "}{" + f"{value:.{digits}f}" + "}")
+        digits = {"RatePct": 4, "AnnualPct": 4, "CloseRusd": 4, "CloseReur": 4, "CloseSpot": 4,
+                  "CloseFwd": 5, "CloseDays": 0}.get(key, 2)
+        text = f"{value:,.0f}".replace(",", r"\,") if key in ("CloseUpfront", "CloseLocked") else f"{value:.{digits}f}"
+        lines.append(r"\newcommand{\Ch" + key + "}{" + text + "}")
     (ROOT / "chapter_values.tex").write_text("\n".join(lines) + "\n")
     print("Reproduced four QuantLets and verified Chapter 1 payoff and compounding identities.")
 
