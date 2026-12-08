@@ -37,11 +37,17 @@ Output:
 - SFSbottomstraddle_summary.csv
 - SFSbottomstraddle.png
 - SFSbottomstraddle.pdf
+- SFSbottomstraddleScheme.png
+- SFSbottomstraddleScheme.pdf
 
 Example: Install requirements.txt and run python SFSbottomstraddle.py from this folder. The script uses the included observations and regenerates the listed outputs.
 
 ```
 <div align="center">
 <img src="https://raw.githubusercontent.com/QuantLet/SFE6/main/Ch01/SFSbottomstraddle/SFSbottomstraddle.png" alt="Image" />
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/QuantLet/SFE6/main/Ch01/SFSbottomstraddle/SFSbottomstraddleScheme.png" alt="Image" />
 </div>
 
