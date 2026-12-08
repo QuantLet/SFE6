@@ -31,11 +31,17 @@ Output:
 - SFEforwardFX_invoice.csv
 - SFEforwardFX.png
 - SFEforwardFX.pdf
+- SFEforwardFXScheme.png
+- SFEforwardFXScheme.pdf
 
 Example: Install requirements.txt and run python SFEforwardFX.py from this folder. The script uses the included observations and regenerates the listed outputs.
 
 ```
 <div align="center">
 <img src="https://raw.githubusercontent.com/QuantLet/SFE6/main/Ch01/SFEforwardFX/SFEforwardFX.png" alt="Image" />
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/QuantLet/SFE6/main/Ch01/SFEforwardFX/SFEforwardFXScheme.png" alt="Image" />
 </div>
 
