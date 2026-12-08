@@ -32,11 +32,17 @@ Output:
 - SFEoptman_summary.csv
 - SFEoptman.png
 - SFEoptman.pdf
+- SFEoptmanScheme.png
+- SFEoptmanScheme.pdf
 
 Example: Install requirements.txt and run python SFEoptman.py from this folder. The script uses the included observations and regenerates the listed outputs.
 
 ```
 <div align="center">
 <img src="https://raw.githubusercontent.com/QuantLet/SFE6/main/Ch02/SFEoptman/SFEoptman.png" alt="Image" />
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/QuantLet/SFE6/main/Ch02/SFEoptman/SFEoptmanScheme.png" alt="Image" />
 </div>
 
