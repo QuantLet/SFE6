@@ -1,0 +1,18 @@
+Name of QuantLet: SFEbtcStraddle
+Published in: "Statistics of Financial Markets"
+Description: "Long at-the-money straddle on one bitcoin from 2026-08-27 to 2026-11-25, priced like the Amazon straddle of Chapter 1. Computes Black-Scholes model premiums, the break-even prices, and the payoff and financed profit at the observed close."
+Keywords: "straddle, bitcoin, cryptocurrency, option premium, payoff, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-09"
+Datafile: observations.csv
+Input: "BTC-USD.CC, SVENY01. EODHD daily bitcoin closes and the Federal Reserve one-year zero yield on 2026-08-27. Strike rounded to the nearest USD 1000. Volatility from 60 daily log returns annualized with 365 days, since bitcoin trades every calendar day. Zero dividends, actual/365 time to expiry."
+Data source:
+  - https://eodhd.com/financial-apis/api-for-historical-data-and-volumes
+  - https://www.federalreserve.gov/data/nominal-yield-curve.htm
+Code: SFEbtcStraddle.py
+Output:
+  - SFEbtcStraddle.csv
+  - SFEbtcStraddle_summary.csv
+  - SFEbtcStraddle.png
+  - SFEbtcStraddle.pdf
+Example: "Install requirements.txt and run python SFEbtcStraddle.py from this folder. The script uses the included observations and regenerates the listed outputs."

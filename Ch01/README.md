@@ -8,15 +8,16 @@ All figures use a transparent background in PNG and PDF, with a frameless legend
 
 The case opens on 27 August 2026 and expires on 25 November 2026, 90 calendar days later. The local `observations.csv` files supply the inputs required by each calculation. Across the chapter they contain the unadjusted daily closes for AMZN.US from May through expiry, the two EURUSD.FOREX closes used for the forward, and the one-year continuously compounded US Treasury zero-coupon yield at inception. The stock prices are USD per share and the exchange rate is USD per EUR. SVENY01 is expressed in annual percentage points. The market and yield snapshots were retrieved on 30 November 2026. [EODHD historical series](https://eodhd.com/financial-apis/api-for-historical-data-and-volumes) · [Federal Reserve nominal yield curve and CSV](https://www.federalreserve.gov/data/nominal-yield-curve.htm)
 
-The forward delivery rate of 1.17 is the inception spot rounded to two decimals for this contract illustration. Option strikes are illustrative. The middle strike is the nearest USD 5 to the inception stock price. The wings lie USD 20 to either side. European option premiums are Black–Scholes model values under zero dividends. Volatility uses the 60 daily close-to-close log returns ending at inception, with sample standard deviation and 252 trading days per year. The one-year Treasury zero rate is held flat for the 90-day horizon, measured on an actual/365 basis. Prices and profits are shown per share. The QuantLets carry the net initial cost to expiry before computing profit and retain full precision until display.
+The forward delivery rate of 1.17 is the inception spot rounded to two decimals for this contract illustration. The close-out on 9 October 2026 uses the FRED H.10 noon buying rate (DEXUSEU), SVENY01 and the ECB one-year AAA spot rate on that date, held flat for the remaining 47 days. Option strikes are illustrative. The middle strike is the nearest USD 5 to the inception stock price. The wings lie USD 20 to either side. European option premiums are Black–Scholes model values under zero dividends. Volatility uses the 60 daily close-to-close log returns ending at inception, with sample standard deviation and 252 trading days per year. The one-year Treasury zero rate is held flat for the 90-day horizon, measured on an actual/365 basis. Prices and profits are shown per share. The QuantLets carry the net initial cost to expiry before computing profit and retain full precision until display.
 
 ## QuantLets
 
 | QuantLet folder | Example or exercise |
 | --- | --- |
-| [SFEforwardFX](SFEforwardFX/) | Long and short euro forward, Figure 1.1 |
+| [SFEforwardFX](SFEforwardFX/) | Long and short euro forward, Figure 1.1; close-out on 9 October 2026 |
 | [SFEshortCall](SFEshortCall/) | Call writer's payoff and profit, Figures 1.2 and 1.3 |
 | [SFSbottomstraddle](SFSbottomstraddle/) | Long straddle, Figure 1.4 |
+| [SFEbtcStraddle](SFEbtcStraddle/) | Long at-the-money straddle on one bitcoin, same dates and rate |
 | [SFEcompounding](SFEcompounding/) | Deposit growth under equivalent compounding conventions |
 
 The original long-straddle implementation is available in the [QuantLet/SFS collection](https://github.com/QuantLet/SFS/tree/cdfe4f164dbeaa776e8cef237b9d3e5433d0cb5c). Each strategy script defines its position, prices the legs and calculates the payoff using its local snapshot.

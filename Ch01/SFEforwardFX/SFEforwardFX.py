@@ -1,4 +1,4 @@
-"""USD settlement of a long and a short EUR forward at an illustrative delivery rate.
+"""USD settlement of a long and a short EUR forward, and the close-out of the long position on 9 October 2026.
 
 Author: Daniel Traian Pele
 """
@@ -65,10 +65,29 @@ def save(fig, name):
     fig.savefig(OUTPUT / (name + ".png"), dpi=180, transparent=True)
     plt.close(fig)
 
-START, END = "2026-08-27", "2026-11-25"
+START, END, CLOSE = "2026-08-27", "2026-11-25", "2026-10-09"
 FX = history("EURUSD.FOREX")
 NOTIONAL = 1_000_000
 STRIKE = Decimal(str(FX[START])).quantize(Decimal("0.01"))
+def closeout():
+    """Close out the long forward on CLOSE by selling a forward with the same maturity.
+
+    The forward price follows covered interest parity, F = S exp((r - d) tau), with the one-year
+    US Treasury zero yield as r and the one-year AAA euro-area zero yield as d, both held flat.
+    """
+    import datetime as dt
+    days = (dt.date.fromisoformat(END) - dt.date.fromisoformat(CLOSE)).days
+    tau = days / 365
+    spot = history("DEXUSEU")[CLOSE]
+    r_usd, r_eur = history("SVENY01")[CLOSE] / 100, history("ECB.AAA.SR_1Y")[CLOSE] / 100
+    fwd = spot * np.exp((r_usd - r_eur) * tau)
+    k = float(STRIKE)
+    upfront = NOTIONAL * (k - fwd) * np.exp(-r_usd * tau)   # paid by the importer for a short at K
+    locked = NOTIONAL * (fwd - k)                             # combined payoff with a short at F
+    assert abs(upfront - (-locked) * np.exp(-r_usd * tau)) < 1e-6
+    return {"spot": spot, "r_usd": r_usd, "r_eur": r_eur, "days": days, "forward": float(fwd),
+            "upfront": float(upfront), "locked": float(locked)}
+
 def main():
     spot = Decimal(str(FX[END]))
     pnl = NOTIONAL * (spot - STRIKE)
@@ -78,7 +97,13 @@ def main():
     invoice = NOTIONAL * spot
     locked_cost = invoice - pnl
     assert locked_cost == NOTIONAL * STRIKE
-    offset = NOTIONAL * (Decimal("1.15") - spot)
+    c = closeout()
+    offset = NOTIONAL * (Decimal(str(c["forward"])) - spot)
+    write_csv("SFEforwardFX_closeout",
+              ["closeout_date", "spot_USD_per_EUR_DEXUSEU", "r_USD_cc", "r_EUR_cc", "days_to_delivery",
+               "forward_USD_per_EUR", "delivery_USD_per_EUR", "upfront_same_K_USD", "locked_payoff_USD"],
+              [[CLOSE, c["spot"], c["r_usd"], c["r_eur"], c["days"], c["forward"], STRIKE,
+                c["upfront"], c["locked"]]])
     write_csv("SFEforwardFX_invoice",
               ["spot_invoice_USD", "long_forward_USD", "hedged_cost_USD", "offset_forward_USD",
                "combined_forward_payoff_USD", "invoice_cost_after_offset_USD"],

@@ -1,4 +1,4 @@
-"""Regenerate Chapter 3 from its seven independently runnable QuantLets."""
+"""Regenerate Chapter 3 from its eight independently runnable QuantLets."""
 import runpy
 from pathlib import Path
 
@@ -20,6 +20,9 @@ def main():
     binomial = load_quantlet("SFEBinomial")["main"]()
     clt = load_quantlet("SFEclt")["main"]()
     moments = load_quantlet("SFEreturnMoments")["main"]()
+    btc = load_quantlet("SFEbtcReturnMoments")["main"]()
+    # Bitcoin is more volatile than the S&P 500 and its daily returns are heavy-tailed too.
+    assert btc["annual_vol"] > moments["daily"]["annual_vol"] and btc["kurtosis"] > 3
     corr = load_quantlet("SFEcorr")["main"]()
     fx = load_quantlet("SFEfxReturns")["main"]()
     dax = load_quantlet("SFEsumm")["main"]()
@@ -56,6 +59,10 @@ def main():
         "DaySkew": number(d["skewness"]), "DayKurt": number(d["kurtosis"]),
         "DayWorstPct": number(100 * d["worst_return"], 1), "DayBeyond": str(d["count_beyond_4sd"]),
         "DayBeyondNormal": number(d["normal_expected_beyond_4sd"]),
+        "BtcN": number(btc["n"], 0), "BtcSd": number(btc["sd"], 4), "BtcVolPct": number(100 * btc["annual_vol"], 1),
+        "BtcSkew": number(btc["skewness"]), "BtcKurt": number(btc["kurtosis"]),
+        "BtcWorstPct": number(100 * btc["worst_return"], 1), "BtcBeyond": str(btc["count_beyond_4sd"]),
+        "BtcBeyondNormal": number(btc["normal_expected_beyond_4sd"]),
         "MonN": str(m["n"]), "MonSd": number(m["sd"], 4), "MonVolPct": number(100 * m["annual_vol"], 1),
         "MonSkew": number(m["skewness"]), "MonKurt": number(m["kurtosis"]),
         "CorrN": str(corr["n"]), "Corr": number(corr["corr"]), "CorrVolA": number(100 * corr["vol_amzn"], 1),
@@ -70,7 +77,7 @@ def main():
     }
     lines = [r"\newcommand{\ChThree" + key + "}{" + value + "}" for key, value in values.items()]
     (ROOT / "chapter_values.tex").write_text("\n".join(lines) + "\n")
-    print("Reproduced seven QuantLets and verified the Chapter 3 distribution, moment and correlation results.")
+    print("Reproduced eight QuantLets and verified the Chapter 3 distribution, moment and correlation results.")
 
 
 if __name__ == "__main__":
