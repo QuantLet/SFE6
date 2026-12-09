@@ -17,6 +17,7 @@ The forward delivery rate of 1.17 is the inception spot rounded to two decimals 
 | [SFEforwardFX](SFEforwardFX/) | Long and short euro forward, Figure 1.1; close-out on 9 October 2026 |
 | [SFEshortCall](SFEshortCall/) | Call writer's payoff and profit, Figures 1.2 and 1.3 |
 | [SFSbottomstraddle](SFSbottomstraddle/) | Long straddle, Figure 1.4 |
+| [SFEbtcStraddle](SFEbtcStraddle/) | Long at-the-money straddle on one bitcoin, same dates and rate |
 | [SFEcompounding](SFEcompounding/) | Deposit growth under equivalent compounding conventions |
 
 The original long-straddle implementation is available in the [QuantLet/SFS collection](https://github.com/QuantLet/SFS/tree/cdfe4f164dbeaa776e8cef237b9d3e5433d0cb5c). Each strategy script defines its position, prices the legs and calculates the payoff using its local snapshot.
