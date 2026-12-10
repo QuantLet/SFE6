@@ -1,0 +1,13 @@
+Name of QuantLet: SFEbinomv
+Published in: "Statistics of Financial Markets"
+Description: "Compares the logarithm of the probabilities of a symmetric ordinary random walk after 100 steps with the log density of the approximating normal distribution N(0, 100)."
+Keywords: "random walk, binomial distribution, normal approximation, tails, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-10"
+Input: "No data; exact binomial probabilities."
+Code: SFEbinomv.py
+Output:
+  - SFEbinomv.csv
+  - SFEbinomv.png
+  - SFEbinomv.pdf
+Example: "Install requirements.txt and run python SFEbinomv.py from this folder. The script regenerates the listed outputs."
