@@ -1,0 +1,14 @@
+Name of QuantLet: SFESimCIR
+Published in: "Statistics of Financial Markets"
+Description: "Simulates a path of the Cox-Ingersoll-Ross process with alpha = 5, mu = 1 and sigma = 0.2 by the Euler scheme and draws the long-run mean with two stationary standard deviations."
+Keywords: "Cox-Ingersoll-Ross, square-root diffusion, mean reversion, Euler scheme, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-11"
+Input: "Simulated data; the seed 2026 is fixed in the code."
+Code: SFESimCIR.py
+Output:
+  - SFESimCIR.csv
+  - SFESimCIR_summary.csv
+  - SFESimCIR.png
+  - SFESimCIR.pdf
+Example: "Install requirements.txt and run python SFESimCIR.py from this folder. The script regenerates the listed outputs."

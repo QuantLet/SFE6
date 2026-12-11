@@ -1,0 +1,17 @@
+Name of QuantLet: SFEitoDrift
+Published in: "Statistics of Financial Markets"
+Description: "Estimates the drift mu, the median growth rate mu - sigma^2/2 and the volatility of the S&P 500 (30 December 2016 to 25 November 2026) and of bitcoin (1 January 2019 to 25 November 2026) and plots log prices against both growth lines."
+Keywords: "Ito's lemma, geometric Brownian motion, volatility drag, bitcoin, S&P 500, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-11"
+Datafile: observations.csv
+Input: "SP500, BTC-USD.CC. Daily S&P 500 closes from FRED and daily EODHD bitcoin closes in USD; 252 trading days a year for the S&P 500, 365 days for bitcoin."
+Data source:
+  - https://fred.stlouisfed.org/series/SP500
+  - https://eodhd.com/financial-apis/api-for-historical-data-and-volumes
+Code: SFEitoDrift.py
+Output:
+  - SFEitoDrift_summary.csv
+  - SFEitoDrift.png
+  - SFEitoDrift.pdf
+Example: "Install requirements.txt and run python SFEitoDrift.py from this folder. The script uses the included observations and regenerates the listed outputs."

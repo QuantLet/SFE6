@@ -1,0 +1,14 @@
+Name of QuantLet: SFELogNormal
+Published in: "Statistics of Financial Markets"
+Description: "Compares the standard normal density with the lognormal density of exp(Z), Z ~ N(0, 1), including the factor 1/x of the change of variable."
+Keywords: "lognormal distribution, normal distribution, density, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-11"
+Input: "No data; the densities are computed in closed form."
+Code: SFELogNormal.py
+Output:
+  - SFELogNormal.csv
+  - SFELogNormal_summary.csv
+  - SFELogNormal.png
+  - SFELogNormal.pdf
+Example: "Install requirements.txt and run python SFELogNormal.py from this folder. The script regenerates the listed outputs."

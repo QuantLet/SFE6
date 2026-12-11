@@ -10,5 +10,6 @@ Each chapter folder contains self-contained QuantLets (code, `Metainfo.txt`, `ob
 | [Ch02](Ch02/) | 2 · Introduction to Option Management |
 | [Ch03](Ch03/) | 3 · Basic Concepts of Probability Theory |
 | [Ch04](Ch04/) | 4 · Stochastic Processes in Discrete Time |
+| [Ch05](Ch05/) | 5 · Stochastic Integrals and Differential Equations |
 
 QuantLets of the earlier editions are in [QuantLet/SFE](https://github.com/QuantLet/SFE).
