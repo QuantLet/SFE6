@@ -1,0 +1,13 @@
+Name of QuantLet: SFEdelta
+Published in: "Statistics of Financial Markets"
+Description: "Delta of a European call as a function of the stock price and the time to maturity (K = 100, r = b = 0.05, sigma = 0.25)."
+Keywords: "Greeks, delta, Black-Scholes, hedging, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-12"
+Input: "No data; the inputs are fixed in the code."
+Code: SFEdelta.py
+Output:
+  - SFEdelta.csv
+  - SFEdelta.pdf
+  - SFEdelta.png
+Example: "Install requirements.txt and run python SFEdelta.py from this folder. The script regenerates the listed outputs."

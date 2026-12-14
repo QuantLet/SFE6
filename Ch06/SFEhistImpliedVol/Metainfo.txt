@@ -1,0 +1,13 @@
+Name of QuantLet: SFEhistImpliedVol
+Published in: "Statistics of Financial Markets"
+Description: "Implied volatility (VIX) against the 21-day historical volatility of the S&P 500, 2017 to 2026, the variance risk premium and the forecasting power of both."
+Keywords: "historical volatility, implied volatility, VIX, variance risk premium, S&P 500, real data, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-12"
+Input: "observations.csv: S&P 500 daily closes (FRED SP500) and VIX (FRED VIXCLS), 30 December 2016 to 25 November 2026."
+Code: SFEhistImpliedVol.py
+Output:
+  - SFEhistImpliedVol.csv
+  - SFEhistImpliedVol.pdf
+  - SFEhistImpliedVol.png
+Example: "Install requirements.txt and run python SFEhistImpliedVol.py from this folder. The script regenerates the listed outputs."

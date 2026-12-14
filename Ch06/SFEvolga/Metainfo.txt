@@ -1,0 +1,13 @@
+Name of QuantLet: SFEvolga
+Published in: "Statistics of Financial Markets"
+Description: "Volga (second derivative with respect to volatility) of a European call as a function of the stock price and the time to maturity."
+Keywords: "Greeks, volga, vomma, vega, Black-Scholes, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-12"
+Input: "No data; the inputs are fixed in the code."
+Code: SFEvolga.py
+Output:
+  - SFEvolga.csv
+  - SFEvolga.pdf
+  - SFEvolga.png
+Example: "Install requirements.txt and run python SFEvolga.py from this folder. The script regenerates the listed outputs."

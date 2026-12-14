@@ -1,0 +1,13 @@
+Name of QuantLet: SFEtheta
+Published in: "Statistics of Financial Markets"
+Description: "Theta of a European call as a function of the stock price and the time to maturity (K = 100, r = b = 0.05, sigma = 0.25)."
+Keywords: "Greeks, theta, time decay, Black-Scholes, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-12"
+Input: "No data; the inputs are fixed in the code."
+Code: SFEtheta.py
+Output:
+  - SFEtheta.csv
+  - SFEtheta.pdf
+  - SFEtheta.png
+Example: "Install requirements.txt and run python SFEtheta.py from this folder. The script regenerates the listed outputs."
