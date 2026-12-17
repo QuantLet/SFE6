@@ -9,25 +9,29 @@ Name of QuantLet: SFEforwardFX
 
 Published in: Statistics of Financial Markets
 
-Description: Computes long and short settlements in USD for a forward on EUR 1 million, using two observed euro closes and an illustrative delivery rate of 1.17 USD per EUR.
+Description: Computes long and short settlements in USD for a forward on EUR 1 million, using two observed euro closes and an illustrative delivery rate of 1.17 USD per EUR. Also closes out the long forward on 2026-10-09 at the covered-interest-parity forward price and reports the upfront payment for an offset at the original rate.
 
 Keywords: FX, forward contract, settlement, Python
 
 Author: Daniel Traian Pele
 
-Date: 2026-11-30
+Date: 2026-12-08
 
 Datafile: observations.csv
 
-Input: EURUSD.FOREX. Two EODHD closes in USD per EUR on 2026-08-27 and 2026-11-25.
+Input: EURUSD.FOREX. Two EODHD closes in USD per EUR on 2026-08-27 and 2026-11-25. DEXUSEU (FRED H.10 noon buying rate), SVENY01 (Federal Reserve) and ECB.AAA.SR_1Y (ECB) on 2026-10-09.
 
 Data source: 
 - https://eodhd.com/financial-apis/api-for-historical-data-and-volumes
+- https://fred.stlouisfed.org/series/DEXUSEU
+- https://www.federalreserve.gov/data/nominal-yield-curve.htm
+- https://data.ecb.europa.eu/data/datasets/YC
 
 Code: SFEforwardFX.py
 
 Output: 
 - SFEforwardFX.csv
+- SFEforwardFX_closeout.csv
 - SFEforwardFX_invoice.csv
 - SFEforwardFX.png
 - SFEforwardFX.pdf

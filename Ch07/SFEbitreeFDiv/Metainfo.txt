@@ -1,0 +1,12 @@
+Name of QuantLet: SFEbitreeFDiv
+Published in: "Statistics of Financial Markets"
+Description: "Binomial tree for a European call with two fixed cash dividends, built for the random component of the stock price (Table 7.5), and the scheme of the non-recombining tree when the dividend is subtracted from the stock price tree (Figure 7.2)."
+Keywords: "binomial tree, discrete dividend, cash dividend, escrowed dividend, non-recombining tree, European call, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-13"
+Code: SFEbitreeFDiv.py
+Output:
+  - SFEbitreeFDiv.csv
+  - SFEbitreeFDivScheme.pdf
+  - SFEbitreeFDivScheme.png
+Example: "Install requirements.txt and run python SFEbitreeFDiv.py from this folder. The script regenerates the listed outputs."

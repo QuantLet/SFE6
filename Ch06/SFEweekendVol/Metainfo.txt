@@ -1,0 +1,13 @@
+Name of QuantLet: SFEweekendVol
+Published in: "Statistics of Financial Markets"
+Description: "Standard deviation of daily log returns by weekday: the Friday-to-Monday S&P 500 return against one-day returns, and bitcoin weekend against weekday returns."
+Keywords: "volatility, weekend effect, trading days, S&P 500, bitcoin, real data, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-12"
+Input: "observations.csv: S&P 500 daily closes (FRED SP500), 30 December 2016 to 25 November 2026, and BTC-USD.CC daily closes (EODHD), 1 January 2019 to 25 November 2026."
+Code: SFEweekendVol.py
+Output:
+  - SFEweekendVol.csv
+  - SFEweekendVol.pdf
+  - SFEweekendVol.png
+Example: "Install requirements.txt and run python SFEweekendVol.py from this folder. The script regenerates the listed outputs."
