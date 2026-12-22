@@ -1,16 +1,16 @@
 # SFEcapvplot
 
-Calibration of the abcd instantaneous volatility of the LIBOR market model to Black caplet volatilities of 13 August 2002 (Table 10.5, Figure 10.5).
+Calibration of the abcd instantaneous volatility of the LIBOR market model to historical caplet volatilities from the US Treasury curve, 27 August 2025 to 27 August 2026 (Table 10.5, Figure 10.5).
 
 Published in: Statistics of Financial Markets
 
-Keywords: LIBOR market model, caplet, implied volatility, calibration, instantaneous volatility, abcd, Python
+Keywords: LIBOR market model, caplet, instantaneous volatility, historical volatility, forward rate, calibration, abcd, real data, Python
 
 Author: Daniel Traian Pele
 
 ## Input
 
-cap.txt: Black implied volatilities of LIBOR caplets with maturities 1 to 20 years, 13 August 2002 (QuantLet SFEcapvplot of the earlier editions).
+observations.csv: daily Svensson parameters BETA0-BETA3, TAU1, TAU2 of the Gurkaynak-Sack-Wright zero-coupon curve (Federal Reserve, feds200628), 27 August 2025 to 27 August 2026.
 
 ## Run
 

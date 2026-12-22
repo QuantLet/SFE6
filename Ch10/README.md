@@ -6,9 +6,9 @@ Figures follow the Chapter 1 style: transparent background, frameless legend cen
 
 ## Data and conventions
 
-- **Yield curve.** The US Treasury zero-coupon yields are those of Gurkaynak, Sack and Wright (2007), published daily by the Federal Reserve (series SVENY01-SVENY30, continuously compounded). The reference date is 27 August 2026, as in Chapters 1, 7, 8 and 9. For maturities that are not published (4, 6, 8 and 9 years) the yields are interpolated linearly.
+- **Yield curve.** The US Treasury zero-coupon yields are those of Gurkaynak, Sack and Wright (2007), published daily by the Federal Reserve (series SVENY01-SVENY30, continuously compounded). The reference date is 27 August 2026, as in Chapters 1, 7, 8 and 9.
 - **Short rate.** The short rate is the 3-month Treasury bill secondary market rate DTB3 (Federal Reserve, via FRED), daily from 2 January 1998 to 30 November 2026, downloaded on 22 December 2026. The 21 quotes of 0.00% are set to 0.01%, the quotation step, because the CIR density is not defined at zero.
-- **Caplet volatilities.** These are the quotes of 13 August 2002 from the QuantLet SFEcapvplot of the earlier editions (`cap.txt`). The fifth edition dated Figure 10.7 to 8 May 2012, but those data were not published.
+- **Caplet volatilities.** Market quotes of caplet volatilities are not freely available. SFEcapvplot therefore estimates them historically from the daily Svensson parameters of the Gurkaynak-Sack-Wright curve (Federal Reserve, file feds200628, downloaded 22 December 2026) for 27 August 2025 to 27 August 2026: one-year forward rates with residual times 0 to 20 years, the volatility of their daily log changes, and the caplet volatilities that follow from it in the time-homogeneous model. The fifth edition used LIBOR caplet quotes of 8 May 2012 that were not published; the 2002 quotes of the old QuantLet (`cap.txt`) remain in QuantLet/SFE.
 
 The fifth edition's Table 10.2 (CIR estimates for 1998-2012: a = 0.111, b = 0.006, sigma = 0.088) and Figure 10.3 (simulated path with a = 0.221, b = 0.02, sigma = 0.055) could not be reproduced. The old 1998-2008 data give a negative b with the old code. Both are replaced by the 1998-2026 estimates.
 
@@ -22,7 +22,7 @@ The fifth edition's Table 10.2 (CIR estimates for 1998-2012: a = 0.111, b = 0.00
 | [SFECIRmle](SFECIRmle/) | Least squares and maximum likelihood estimation of the CIR model (Table 10.3), Section 10.6 |
 | [SFEsimCIR](SFEsimCIR/) | Observed T-bill rate and simulated CIR paths (Figure 10.3), Section 10.6 |
 | [SFEcirPricing](SFEcirPricing/) | CIR bond prices against the market curve (Table 10.4, Figure 10.4), Section 10.6 |
-| [SFEcapvplot](SFEcapvplot/) | Calibration of the LMM instantaneous volatility to caplets (Table 10.5, Figure 10.5), Section 10.6 |
+| [SFEcapvplot](SFEcapvplot/) | Historical forward-rate volatilities and calibration of the LMM instantaneous volatility (Table 10.5, Figure 10.5), Section 10.6 |
 
 ## Checking answers
 
@@ -32,7 +32,7 @@ The fifth edition's Table 10.2 (CIR estimates for 1998-2012: a = 0.111, b = 0.00
 - the simulation uses the estimates of SFECIRmle, the Feller ratio exceeds one, and the standard error of a is large;
 - the July 2023 curve is inverted;
 - the one-year swap rate equals the one-year forward rate, the discount factors and forward rates are consistent, and every swap rate lies between the zero yield and the forward rate;
-- the abcd parameters satisfy a + d > 0, c > 0 and d > 0, with all k_n between 0.97 and 1.03;
+- the historical forward volatilities are humped, and the abcd parameters satisfy a + d > 0, c > 0 and d > 0, with all k_n between 0.95 and 1.05;
 - the CIR yields lie below the market yields.
 
 ## Corrections

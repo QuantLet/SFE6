@@ -1,7 +1,7 @@
 """Discount factors, forward rates, FRA and swap rates from the US Treasury zero curve on 27 August 2026 (Table 10.1).
 
-Zero yields: Gurkaynak-Sack-Wright (SVENY, continuously compounded) for 1, 2, 3, 5, 7 and 10 years; yields for
-4, 6, 8 and 9 years are interpolated linearly in maturity. With V(t,T) = exp{-Y(t,T)(T-t)}:
+Zero yields: Gurkaynak-Sack-Wright (SVENY01-SVENY30, continuously compounded) on 27 August 2026; maturities that
+are missing from the file would be interpolated linearly (none is missing). With V(t,T) = exp{-Y(t,T)(T-t)}:
   simple forward rate  F(t,T,T+1) = V(t,T)/V(t,T+1) - 1, equation (10.5);
   par swap rate        R_S(t,T) = {1 - V(t,T)} / sum_i V(t,t_i), annual fixed payments, equation (10.21);
   receiver swap with R_K = 4.5% and notional 1 (value per unit notional), equation (10.18).

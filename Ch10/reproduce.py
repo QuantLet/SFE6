@@ -31,7 +31,7 @@ def main():
     assert all(abs(r["V"] * (1 + r["F"]) - (swap[i - 1]["V"] if i else 1.)) < 1e-12 for i, r in enumerate(swap))
     assert mle["loglik"] > 0 and all(abs(r["swap"] - r["Y"]) < .01 for r in swap)
     assert all(min(r["Y"], r["F"]) - 1e-3 <= r["swap"] <= max(r["Y"], r["F"]) + 1e-3 for r in swap)
-    assert cap["c"] > 0 and cap["d"] > 0 and cap["a"] + cap["d"] > 0 and .97 < cap["k_min"] <= cap["k_max"] < 1.03
+    assert cap["c"] > 0 and cap["d"] > 0 and cap["a"] + cap["d"] > 0 and .95 < cap["k_min"] <= cap["k_max"] < 1.05 and 0 < cap["u_max"] < 5 and cap["v_max"] > max(cap["v0"], cap["v20"])
     tab = {m: (p, y) for m, p, y in price["table"]}
     assert all(-log(tab[m][0]) / m < tab[m][1] for m in tab if tab[m][1] is not None)  # CIR below the market
 
@@ -46,7 +46,10 @@ def main():
          "RZero": number(100 * price["r0"]), "CirLimitEst": number(100 * price["limit"]),
          "BondQuarter": number(tab[.25][0], 4),
          "CapA": number(cap["a"], 4), "CapB": number(cap["b"], 4), "CapC": number(cap["c"], 4), "CapD": number(cap["d"], 4),
-         "CapKmin": number(cap["k_min"], 3), "CapKmax": number(cap["k_max"], 3), "CapRmse": number(100 * cap["rmse"], 2)}
+         "CapKmin": number(cap["k_min"], 3), "CapKmax": number(cap["k_max"], 3), "CapRmse": number(100 * cap["rmse"], 2),
+         "CapDays": str(cap["days"]), "CapVmax": number(100 * cap["v_max"], 1), "CapUmax": number(cap["u_max"], 1),
+         "CapVzero": number(100 * cap["v0"], 1), "CapVtwenty": number(100 * cap["v20"], 1),
+         "CapVolOne": number(100 * cap["vol1"], 1), "CapVolTwenty": number(100 * cap["vol20"], 1)}
     names = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten",
              20: "Twenty", 30: "Thirty"}
     for m in (1, 2, 5, 10, 30):
