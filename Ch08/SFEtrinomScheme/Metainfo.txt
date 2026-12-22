@@ -1,0 +1,11 @@
+Name of QuantLet: SFEtrinomScheme
+Published in: "Statistics of Financial Markets"
+Description: "One step of the trinomial model: the three possible price movements with probabilities p1, p2, p3 (Figure 8.4)."
+Keywords: "trinomial model, price tree, scheme, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-22"
+Code: SFEtrinomScheme.py
+Output:
+  - SFEtrinomScheme.pdf
+  - SFEtrinomScheme.png
+Example: "Install requirements.txt and run python SFEtrinomScheme.py from this folder. The script regenerates the listed outputs."

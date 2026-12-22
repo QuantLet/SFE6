@@ -9,5 +9,10 @@ Each chapter folder contains self-contained QuantLets (code, `Metainfo.txt`, `ob
 | [Ch01](Ch01/) | 1 · Derivatives |
 | [Ch02](Ch02/) | 2 · Introduction to Option Management |
 | [Ch03](Ch03/) | 3 · Basic Concepts of Probability Theory |
+| [Ch04](Ch04/) | 4 · Stochastic Processes in Discrete Time |
+| [Ch05](Ch05/) | 5 · Stochastic Integrals and Differential Equations |
+| [Ch06](Ch06/) | 6 · Black–Scholes Option Pricing Model |
+| [Ch07](Ch07/) | 7 · Binomial Model for European Options |
+| [Ch08](Ch08/) | 8 · American Options |
 
 QuantLets of the earlier editions are in [QuantLet/SFE](https://github.com/QuantLet/SFE).

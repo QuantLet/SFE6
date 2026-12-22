@@ -1,4 +1,4 @@
-"""Regenerate Chapter 2 from its five independently runnable QuantLets."""
+"""Regenerate Chapter 2 from its six independently runnable QuantLets."""
 import runpy
 from pathlib import Path
 
@@ -22,6 +22,9 @@ def main():
     exer = load_quantlet("SFEexerput")["main"]()
     optman = load_quantlet("SFEoptman")["main"]()
     binary = load_quantlet("SFEbinaryOnePeriod")["main"]()
+    btc = load_quantlet("SFEbtcPutCall")["main"]()
+    # The bitcoin options of Chapter 1 satisfy the parity with D_t = 0.
+    assert abs(btc["call"] - btc["put"] - btc["forward_value"]) < 1e-8
 
     # Both insurance QuantLets solve the same strike equation for Amazon.
     assert abs(exer["amazon"]["strike"] - optman["strike"]) < 1e-8
@@ -33,6 +36,10 @@ def main():
     p = parity_package
     amazon, case_i, case_ii = exer["amazon"], exer["case_i"], exer["case_ii"]
     values = {
+        "BtcSpotStart": number(btc["spot_start"], 0), "BtcSpotEnd": number(btc["spot_end"], 0),
+        "BtcStrike": number(btc["strike"], 0), "BtcCall": number(btc["call"], 0), "BtcPut": number(btc["put"], 0),
+        "BtcDiscStrike": number(btc["discounted_strike"], 0), "BtcForwardValue": number(btc["forward_value"], 0),
+        "BtcForward": number(btc["forward_price"], 0), "BtcPutPayoff": number(btc["put_payoff"], 0),
         "SpotStart": number(p["S0"]), "SpotEnd": number(p["ST"]), "RatePct": number(100 * p["RATE"], 4),
         "HistVol": number(100 * p["SIGMA"]), "EurRatePct": number(100 * cip["R_EUR"], 4),
         "FXSpot": f"{cip['SPOT']:.5f}", "FXEnd": f"{cip['SPOT_END']:.5f}", "FXForward": f"{fx['forward']:.5f}",
@@ -57,13 +64,14 @@ def main():
         "BinPrice": number(binary["price"]), "BinReplica": number(binary["replica_at_close"]),
         "CaseiStrike": number(case_i["strike"]), "CaseiShares": number(case_i["shares"]),
         "CaseiOptions": number(case_i["options"]), "CaseiPut": number(case_i["put"]),
-        "CaseiCall": number(case_i["call"]), "CaseiiStrike": number(case_ii["strike"]),
+        "CaseiCall": number(case_i["call"]), "CaseiBond": number(case_i["bond"]),
+        "CaseiCallBudget": number(case_i["call_budget"]), "CaseiiStrike": number(case_ii["strike"]),
         "CaseiiShares": number(case_ii["shares"]), "CaseiiPut": number(case_ii["put"]),
-        "CaseiiCall": number(case_ii["call"]),
+        "CaseiiCall": number(case_ii["call"]), "CaseiiBond": number(case_ii["bond"]),
     }
     lines = [r"\newcommand{\ChTwo" + key + "}{" + value + "}" for key, value in values.items()]
     (ROOT / "chapter_values.tex").write_text("\n".join(lines) + "\n")
-    print("Reproduced five QuantLets and verified Chapter 2 arbitrage, insurance and binary-model identities.")
+    print("Reproduced six QuantLets and verified Chapter 2 arbitrage, insurance and binary-model identities.")
 
 
 if __name__ == "__main__":

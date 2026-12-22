@@ -1,0 +1,11 @@
+quantity,value
+call_eur,30.769416
+call_am,30.769416
+put_eur,6.051397
+put_am,6.211589
+binomial_100,30.769416
+bs_call,30.741575
+bs_put,6.023141
+explicit_50,30.751632
+explicit_h,0.244949
+explicit_500,30.741699

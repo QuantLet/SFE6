@@ -34,5 +34,4 @@ Output:
 - SFEexerput_amazon.csv
 
 Example: Install requirements.txt and run python SFEexerput.py from this folder. The script uses the included observations and regenerates the listed outputs.
-
 ```

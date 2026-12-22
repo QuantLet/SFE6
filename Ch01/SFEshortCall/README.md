@@ -41,18 +41,17 @@ Output:
 - SFEshortCallProfitScheme.pdf
 
 Example: Install requirements.txt and run python SFEshortCall.py from this folder. The script uses the included observations and regenerates the listed outputs.
-
 ```
 <div align="center">
 <img src="https://raw.githubusercontent.com/QuantLet/SFE6/main/Ch01/SFEshortCall/SFEshortCallPayoff.png" alt="Image" />
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/QuantLet/SFE6/main/Ch01/SFEshortCall/SFEshortCallPayoffScheme.png" alt="Image" />
+<img src="https://raw.githubusercontent.com/QuantLet/SFE6/main/Ch01/SFEshortCall/SFEshortCallProfit.png" alt="Image" />
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/QuantLet/SFE6/main/Ch01/SFEshortCall/SFEshortCallProfit.png" alt="Image" />
+<img src="https://raw.githubusercontent.com/QuantLet/SFE6/main/Ch01/SFEshortCall/SFEshortCallPayoffScheme.png" alt="Image" />
 </div>
 
 <div align="center">

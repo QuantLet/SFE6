@@ -1,0 +1,6 @@
+model,alpha,mu,sigma,half_life_days,phi,feller_2_alpha_mu,sigma_squared
+OU,9.681,18.904,32.081,18.04,0.96231,,
+CIR,7.313,18.949,6.298,23.89,,277.15,39.66
+
+start,end,n,mean_vix,max_vix,max_date,sd_change_below_15,mean_level_below_15,sd_change_above_30,mean_level_above_30,days_below_15,days_above_30
+2016-12-30,2026-11-25,2523,18.76,82.69,2020-03-16,0.805,12.63,4.921,37.91,807,156

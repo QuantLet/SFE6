@@ -1,0 +1,20 @@
+Name of QuantLet: SFEBinomp
+Published in: "Statistics of Financial Markets"
+Description: "Simulates three paths of length 100 of an ordinary random walk for p = 0.5, 0.4 and 0.6 and draws the mean and the two-standard-deviation band."
+Keywords: "random walk, binomial process, drift, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-10"
+Input: "Simulated data; the seed 2026 is fixed in the code."
+Code: SFEBinomp.py
+Output:
+  - SFEBinomp_1.csv
+  - SFEBinomp_2.csv
+  - SFEBinomp_3.csv
+  - SFEBinomp_summary.csv
+  - SFEBinomp_1.png
+  - SFEBinomp_1.pdf
+  - SFEBinomp_2.png
+  - SFEBinomp_2.pdf
+  - SFEBinomp_3.png
+  - SFEBinomp_3.pdf
+Example: "Install requirements.txt and run python SFEBinomp.py from this folder. The script regenerates the listed outputs."

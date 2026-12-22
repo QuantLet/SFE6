@@ -31,5 +31,4 @@ Output:
 - SFEsumm_summary.csv
 
 Example: Install requirements.txt and run python SFEsumm.py from this folder. The script uses the included observations and regenerates the listed outputs.
-
 ```

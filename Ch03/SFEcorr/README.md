@@ -34,7 +34,6 @@ Output:
 - SFEcorr.pdf
 
 Example: Install requirements.txt and run python SFEcorr.py from this folder. The script uses the included observations and regenerates the listed outputs.
-
 ```
 <div align="center">
 <img src="https://raw.githubusercontent.com/QuantLet/SFE6/main/Ch03/SFEcorr/SFEcorr.png" alt="Image" />

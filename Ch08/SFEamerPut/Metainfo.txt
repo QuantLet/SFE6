@@ -1,0 +1,13 @@
+Name of QuantLet: SFEamerPut
+Published in: "Statistics of Financial Markets"
+Description: "European and American put on Amazon, 27 August 2026, strike 255 USD, expiry 25 November 2026: put values against the share price, intrinsic value, early exercise premium and critical price S** (Figure 8.1)."
+Keywords: "American put, early exercise, critical price, Amazon, trinomial tree, real data, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-22"
+Input: "observations.csv: daily closes of AMZN.US (EODHD) and the one-year Treasury zero yield SVENY01 (Federal Reserve) on 27 August 2026."
+Code: SFEamerPut.py
+Output:
+  - SFEamerPut.csv
+  - SFEamerPut.pdf
+  - SFEamerPut.png
+Example: "Install requirements.txt and run python SFEamerPut.py from this folder. The script regenerates the listed outputs."

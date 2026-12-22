@@ -35,7 +35,6 @@ if len(pretrade) != 61:
     raise ValueError("A full window of 60 daily log returns is required.")
 SIGMA = statistics.stdev(math.log(b / a) for a, b in zip(pretrade, pretrade[1:])) * math.sqrt(252)
 K = 5 * round(S0 / 5)
-LOW, HIGH = K - 20, K + 20
 GROWTH = math.exp(RATE * T)
 
 

@@ -1,0 +1,9 @@
+dividend,option,style,value_USD
+fixed amount,call,European,1.1623
+fixed amount,call,American,1.2705
+fixed amount,put,European,1.2884
+fixed amount,put,American,1.3054
+percentage,call,European,1.1623
+percentage,call,American,1.2868
+percentage,put,European,1.2884
+percentage,put,American,1.3054

@@ -1,0 +1,13 @@
+Name of QuantLet: SFErangen2
+Published in: "Statistics of Financial Markets"
+Description: "Linear congruential generator N_i = 1229 N_{i-1} mod 2048: the pairs (U_{i-1}, U_i) lie on five parallel lines and the period is 512."
+Keywords: "random number generator, linear congruential generator, lattice, period, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-12"
+Input: "No data; the inputs are fixed in the code."
+Code: SFErangen2.py
+Output:
+  - SFErangen2.csv
+  - SFErangen2.pdf
+  - SFErangen2.png
+Example: "Install requirements.txt and run python SFErangen2.py from this folder. The script regenerates the listed outputs."

@@ -1,0 +1,13 @@
+Name of QuantLet: SFETrinomp
+Published in: "Statistics of Financial Markets"
+Description: "Simulates five paths of length 100 of a trinomial process with u = d = 1 and p = q = 0.25 and draws the two-standard-deviation band."
+Keywords: "trinomial process, random walk, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-10"
+Input: "Simulated data; the seed 2026 is fixed in the code."
+Code: SFETrinomp.py
+Output:
+  - SFETrinomp.csv
+  - SFETrinomp.png
+  - SFETrinomp.pdf
+Example: "Install requirements.txt and run python SFETrinomp.py from this folder. The script regenerates the listed outputs."

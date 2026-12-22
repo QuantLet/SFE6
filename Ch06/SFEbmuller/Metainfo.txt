@@ -1,0 +1,13 @@
+Name of QuantLet: SFEbmuller
+Published in: "Statistics of Financial Markets"
+Description: "Box-Muller method: 2 000 pairs of independent standard normal variables from pairs of uniforms."
+Keywords: "Box-Muller, normal distribution, random number generator, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-12"
+Input: "Simulated data; the seed 2026 is fixed in the code."
+Code: SFEbmuller.py
+Output:
+  - SFEbmuller.csv
+  - SFEbmuller.pdf
+  - SFEbmuller.png
+Example: "Install requirements.txt and run python SFEbmuller.py from this folder. The script regenerates the listed outputs."

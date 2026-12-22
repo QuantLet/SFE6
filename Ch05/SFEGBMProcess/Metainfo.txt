@@ -1,0 +1,13 @@
+Name of QuantLet: SFEGBMProcess
+Published in: "Statistics of Financial Markets"
+Description: "Simulates a path of geometric Brownian motion with mu = 0.05 and sigma = 0.2 from its exact solution and draws the mean S_0 exp(mu t) and the median S_0 exp((mu - sigma^2/2) t)."
+Keywords: "geometric Brownian motion, stock price model, Ito's lemma, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-11"
+Input: "Simulated data; the seed 2026 is fixed in the code."
+Code: SFEGBMProcess.py
+Output:
+  - SFEGBMProcess.csv
+  - SFEGBMProcess.png
+  - SFEGBMProcess.pdf
+Example: "Install requirements.txt and run python SFEGBMProcess.py from this folder. The script regenerates the listed outputs."
