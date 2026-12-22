@@ -1,0 +1,11 @@
+Name of QuantLet: SFEbasketDAX
+Published in: "Statistics of Financial Markets"
+Description: "At-the-money basket call on SAP, Siemens and BASF, 27 August to 25 November 2026: Monte Carlo of the three-dimensional geometric Brownian motion, Levy (1992) moment matching and the sum of single-stock calls as upper bound."
+Keywords: "basket option, multivariate geometric Brownian motion, moment matching, Levy approximation, correlation, Monte Carlo, real data, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-22"
+Input: "observations.csv: XETRA closes of SAP.XETRA, SIE.XETRA and BAS.XETRA (EODHD), May to November 2026, and the one-year ECB AAA spot rate on 27 August 2026 (ECB)."
+Code: SFEbasketDAX.py
+Output:
+  - SFEbasketDAX.csv
+Example: "Install requirements.txt and run python SFEbasketDAX.py from this folder. The script regenerates the listed outputs."

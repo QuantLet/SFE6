@@ -1,0 +1,5 @@
+certificate,barrier_strike,price_27Aug_EUR,monte_carlo_EUR,mc_std_error,plain_vanilla_EUR,knocked_out_on,payoff_25Nov_EUR
+Long 5%,25000,14.9819,14.9563,0.0348,16.844,2026-10-01,0.0
+Long 10%,23700,28.1888,28.1738,0.0374,28.4709,,10.0213
+Short 5%,27700,11.9781,11.9957,0.031,14.0934,,29.9787
+Short 10%,29000,24.5216,24.5446,0.0361,25.0848,,42.9787

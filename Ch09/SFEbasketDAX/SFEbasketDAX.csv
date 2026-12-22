@@ -1,0 +1,13 @@
+stock,S0,S_T,shares_in_basket,volatility,corr_SAP,corr_Siemens,corr_BASF
+SAP,189.88,189.82,0.175549,0.453597,1.0,-0.1165,0.0701
+Siemens,286.95,245.5,0.116164,0.271315,-0.1165,1.0,-0.0267
+BASF,51.51,49.2,0.647124,0.221526,0.0701,-0.0267,1.0
+
+quantity,value
+monte_carlo,4.016381
+mc_std_error,0.006088
+levy,4.033796
+sum_of_single_calls,6.555145
+basket_volatility,0.187261
+B_T,93.679603
+payoff,0

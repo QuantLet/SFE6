@@ -1,0 +1,8 @@
+option,value_27Aug_EUR,mc_std_error,payoff_25Nov_EUR
+Plain vanilla call,7.5913,,0.0
+Fixed strike Asian call,4.377,0.0001,0.0
+Average strike call,4.2502,0.0096,0.0
+"Lookback put, continuous",12.8095,,
+"Lookback put, daily",11.5255,0.0149,20.6975
+"Cliquet call, 3 resets",12.5011,,0.022
+"Chooser, T0 = 26 Oct",12.2315,,16.6511

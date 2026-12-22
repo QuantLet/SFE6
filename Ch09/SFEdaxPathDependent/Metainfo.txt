@@ -1,0 +1,13 @@
+Name of QuantLet: SFEdaxPathDependent
+Published in: "Statistics of Financial Markets"
+Description: "Asian (fixed and average strike, geometric control variate), lookback (continuous and daily monitoring), cliquet and chooser options on the DAX bought at the money on 27 August 2026 and expiring on 25 November 2026; observed payoffs and Figure 9.3 with the running average and maximum (Table 9.5)."
+Keywords: "Asian option, lookback option, cliquet option, chooser option, control variate, Monte Carlo, DAX, real data, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-22"
+Input: "observations.csv: daily closes of the DAX performance index GDAXI.INDX (EODHD), May to November 2026, and the one-year ECB AAA spot rate on 27 August 2026 (ECB)."
+Code: SFEdaxPathDependent.py
+Output:
+  - SFEdaxPathDependent.csv
+  - SFEdaxPathDependent.pdf
+  - SFEdaxPathDependent.png
+Example: "Install requirements.txt and run python SFEdaxPathDependent.py from this folder. The script regenerates the listed outputs."

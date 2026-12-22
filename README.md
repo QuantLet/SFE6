@@ -14,5 +14,6 @@ Each chapter folder contains self-contained QuantLets (code, `Metainfo.txt`, `ob
 | [Ch06](Ch06/) | 6 · Black–Scholes Option Pricing Model |
 | [Ch07](Ch07/) | 7 · Binomial Model for European Options |
 | [Ch08](Ch08/) | 8 · American Options |
+| [Ch09](Ch09/) | 9 · Exotic Options |
 
 QuantLets of the earlier editions are in [QuantLet/SFE](https://github.com/QuantLet/SFE).
