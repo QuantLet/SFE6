@@ -1,0 +1,12 @@
+Name of QuantLet: SFEcir
+Published in: "Statistics of Financial Markets"
+Description: "Term structure of the CIR model for a = b = sigma = 0.1 and r = 0.02, 0.05, 0.15; closed-form bond price checked against the Riccati equations (Figure 10.2)."
+Keywords: "CIR model, term structure, zero-coupon bond, Riccati equation, short rate model, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-22"
+Code: SFEcir.py
+Output:
+  - SFEcir.csv
+  - SFEcir.pdf
+  - SFEcir.png
+Example: "Install requirements.txt and run python SFEcir.py from this folder. The script regenerates the listed outputs."

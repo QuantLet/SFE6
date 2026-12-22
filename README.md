@@ -15,5 +15,6 @@ Each chapter folder contains self-contained QuantLets (code, `Metainfo.txt`, `ob
 | [Ch07](Ch07/) | 7 · Binomial Model for European Options |
 | [Ch08](Ch08/) | 8 · American Options |
 | [Ch09](Ch09/) | 9 · Exotic Options |
+| [Ch10](Ch10/) | 10 · Interest Rates and Interest Rate Derivatives |
 
 QuantLets of the earlier editions are in [QuantLet/SFE](https://github.com/QuantLet/SFE).

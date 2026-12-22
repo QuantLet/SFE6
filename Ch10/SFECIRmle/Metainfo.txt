@@ -1,0 +1,11 @@
+Name of QuantLet: SFECIRmle
+Published in: "Statistics of Financial Markets"
+Description: "Conditional least squares and maximum likelihood estimation of the CIR model for the 3-month US Treasury bill rate, 1998-2026, with standard errors and the Feller ratio (Table 10.3)."
+Keywords: "CIR model, maximum likelihood, noncentral chi-square, Bessel function, Treasury bill, short rate, real data, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-22"
+Input: "observations.csv: daily 3-month Treasury bill secondary market rate DTB3 (Federal Reserve, via FRED), 2 January 1998 to 30 November 2026."
+Code: SFECIRmle.py
+Output:
+  - SFECIRmle.csv
+Example: "Install requirements.txt and run python SFECIRmle.py from this folder. The script regenerates the listed outputs."

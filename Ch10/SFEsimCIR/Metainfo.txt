@@ -1,0 +1,13 @@
+Name of QuantLet: SFEsimCIR
+Published in: "Statistics of Financial Markets"
+Description: "Observed 3-month Treasury bill rate and three CIR paths simulated with the exact transition and the estimated parameters (Figure 10.3)."
+Keywords: "CIR model, simulation, noncentral chi-square, Treasury bill, short rate, real data, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-22"
+Input: "observations.csv: daily 3-month Treasury bill secondary market rate DTB3 (Federal Reserve, via FRED), 2 January 1998 to 30 November 2026."
+Code: SFEsimCIR.py
+Output:
+  - SFEsimCIR.csv
+  - SFEsimCIR.pdf
+  - SFEsimCIR.png
+Example: "Install requirements.txt and run python SFEsimCIR.py from this folder. The script regenerates the listed outputs."

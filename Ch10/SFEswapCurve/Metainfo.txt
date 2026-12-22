@@ -1,0 +1,11 @@
+Name of QuantLet: SFEswapCurve
+Published in: "Statistics of Financial Markets"
+Description: "Discount factors, one-year forward rates, par swap rates and receiver swap values from the US Treasury zero curve on 27 August 2026 (Table 10.1)."
+Keywords: "interest rate swap, swap rate, forward rate, discount factor, FRA, US Treasury, real data, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-22"
+Input: "observations.csv: US Treasury zero-coupon yields SVENY of Gurkaynak, Sack and Wright (Federal Reserve, feds200628), continuously compounded, 27 August 2026."
+Code: SFEswapCurve.py
+Output:
+  - SFEswapCurve.csv
+Example: "Install requirements.txt and run python SFEswapCurve.py from this folder. The script regenerates the listed outputs."
