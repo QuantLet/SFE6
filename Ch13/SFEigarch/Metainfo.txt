@@ -1,0 +1,12 @@
+Name of QuantLet: SFEigarch
+Published in: "Statistics of Financial Markets"
+Description: "Rolling GARCH(1,1) estimates and long-horizon variance forecasts for the DAX since 2005, and the effect of a structural break on the persistence (Figure 13.9)."
+Keywords: "GARCH, IGARCH effect, structural break, volatility forecast, DAX, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEigarch.py
+Output:
+  - SFEigarch.csv
+  - SFEigarch.pdf
+  - SFEigarch.png
+Example: "Install requirements.txt and run python SFEigarch.py from this folder. The script regenerates the listed outputs."

@@ -1,0 +1,12 @@
+Name of QuantLet: SFElikarch1
+Published in: "Statistics of Financial Markets"
+Description: "Conditional log-likelihood of 20 generated ARCH(1) processes for n = 100 and n = 1000 (Figure 13.5)."
+Keywords: "ARCH, conditional likelihood, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFElikarch1.py
+Output:
+  - SFElikarch1.csv
+  - SFElikarch1.pdf
+  - SFElikarch1.png
+Example: "Install requirements.txt and run python SFElikarch1.py from this folder. The script regenerates the listed outputs."

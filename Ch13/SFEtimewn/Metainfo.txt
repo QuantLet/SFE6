@@ -1,0 +1,12 @@
+Name of QuantLet: SFEtimewn
+Published in: "Statistics of Financial Markets"
+Description: "Gaussian white noise, n = 1000 (Figure 13.1)."
+Keywords: "white noise, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEtimewn.py
+Output:
+  - SFEtimewn.csv
+  - SFEtimewn.pdf
+  - SFEtimewn.png
+Example: "Install requirements.txt and run python SFEtimewn.py from this folder. The script regenerates the listed outputs."

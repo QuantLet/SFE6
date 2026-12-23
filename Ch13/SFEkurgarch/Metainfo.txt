@@ -1,0 +1,12 @@
+Name of QuantLet: SFEkurgarch
+Published in: "Statistics of Financial Markets"
+Description: "Contour lines of the kurtosis of a GARCH(1,1) process with normal innovations (Figure 13.6)."
+Keywords: "GARCH, kurtosis, fourth moment, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEkurgarch.py
+Output:
+  - SFEkurgarch.csv
+  - SFEkurgarch.pdf
+  - SFEkurgarch.png
+Example: "Install requirements.txt and run python SFEkurgarch.py from this folder. The script regenerates the listed outputs."

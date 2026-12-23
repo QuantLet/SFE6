@@ -1,0 +1,12 @@
+Name of QuantLet: SFElikgarch
+Published in: "Statistics of Financial Markets"
+Description: "Contour lines and profile of the log-likelihood of a generated GARCH(1,1) process (Figure 13.7)."
+Keywords: "GARCH, likelihood, profile likelihood, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFElikgarch.py
+Output:
+  - SFElikgarch.csv
+  - SFElikgarch.pdf
+  - SFElikgarch.png
+Example: "Install requirements.txt and run python SFElikgarch.py from this folder. The script regenerates the listed outputs."

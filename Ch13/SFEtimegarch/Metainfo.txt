@@ -1,0 +1,12 @@
+Name of QuantLet: SFEtimegarch
+Published in: "Statistics of Financial Markets"
+Description: "Simulated GARCH(1,1) process with its conditional volatility band, driven by the noise of SFEtimewn (Figure 13.2)."
+Keywords: "GARCH, simulation, volatility clustering, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEtimegarch.py
+Output:
+  - SFEtimegarch.csv
+  - SFEtimegarch.pdf
+  - SFEtimegarch.png
+Example: "Install requirements.txt and run python SFEtimegarch.py from this folder. The script regenerates the listed outputs."

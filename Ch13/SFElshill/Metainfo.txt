@@ -1,0 +1,10 @@
+Name of QuantLet: SFElshill
+Published in: "Statistics of Financial Markets"
+Description: "Least squares and Hill estimators of the tail index for two indices and 40 German and British stocks (Tables 13.1 and 13.2)."
+Keywords: "tail index, Hill estimator, heavy tails, DAX, FTSE 100, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFElshill.py
+Output:
+  - SFElshill.csv
+Example: "Install requirements.txt and run python SFElshill.py from this folder. The script regenerates the listed outputs."

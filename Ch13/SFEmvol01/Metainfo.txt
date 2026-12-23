@@ -1,0 +1,10 @@
+Name of QuantLet: SFEmvol01
+Published in: "Statistics of Financial Markets"
+Description: "Descriptive statistics of DAX and FTSE 100 returns on common trading days (Table 13.6)."
+Keywords: "descriptive statistics, DAX, FTSE 100, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEmvol01.py
+Output:
+  - SFEmvol01.csv
+Example: "Install requirements.txt and run python SFEmvol01.py from this folder. The script regenerates the listed outputs."

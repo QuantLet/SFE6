@@ -1,0 +1,12 @@
+Name of QuantLet: SFEmvol03
+Published in: "Statistics of Financial Markets"
+Description: "Simulated variances and covariance of a bivariate BEKK model and of two independent GARCH processes (Figure 13.13)."
+Keywords: "multivariate GARCH, BEKK, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEmvol03.py
+Output:
+  - SFEmvol03.csv
+  - SFEmvol03.pdf
+  - SFEmvol03.png
+Example: "Install requirements.txt and run python SFEmvol03.py from this folder. The script regenerates the listed outputs."

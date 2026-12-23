@@ -1,0 +1,12 @@
+Name of QuantLet: SFEtimeret
+Published in: "Statistics of Financial Markets"
+Description: "Daily log returns of the DAX and the FTSE 100, December 2016 to November 2026 (Figure 13.3)."
+Keywords: "log returns, DAX, FTSE 100, volatility clustering, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEtimeret.py
+Output:
+  - SFEtimeret.csv
+  - SFEtimeret.pdf
+  - SFEtimeret.png
+Example: "Install requirements.txt and run python SFEtimeret.py from this folder. The script regenerates the listed outputs."

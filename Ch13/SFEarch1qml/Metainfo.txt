@@ -1,0 +1,10 @@
+Name of QuantLet: SFEarch1qml
+Published in: "Statistics of Financial Markets"
+Description: "Monte Carlo study of the QML estimator of an ARCH(1) model with alpha = 0.9 (Table 13.3)."
+Keywords: "ARCH, quasi maximum likelihood, Monte Carlo simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEarch1qml.py
+Output:
+  - SFEarch1qml.csv
+Example: "Install requirements.txt and run python SFEarch1qml.py from this folder. The script regenerates the listed outputs."

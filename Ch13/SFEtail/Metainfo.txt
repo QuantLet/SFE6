@@ -1,0 +1,12 @@
+Name of QuantLet: SFEtail
+Published in: "Statistics of Financial Markets"
+Description: "Largest returns and losses of the DAX and the FTSE 100 on a log-log scale with least squares lines (Figure 13.4)."
+Keywords: "tail index, Pareto tail, regression, DAX, FTSE 100, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEtail.py
+Output:
+  - SFEtail.csv
+  - SFEtail.pdf
+  - SFEtail.png
+Example: "Install requirements.txt and run python SFEtail.py from this folder. The script regenerates the listed outputs."

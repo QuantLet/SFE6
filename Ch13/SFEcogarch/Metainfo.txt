@@ -1,0 +1,12 @@
+Name of QuantLet: SFEcogarch
+Published in: "Statistics of Financial Markets"
+Description: "Simulation, filtering and pseudo maximum likelihood estimation of a COGARCH(1,1) process at irregular times (Figure 13.14, Table 13.8)."
+Keywords: "COGARCH, Levy process, pseudo maximum likelihood, irregular spacing, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEcogarch.py
+Output:
+  - SFEcogarch.csv
+  - SFEcogarch.pdf
+  - SFEcogarch.png
+Example: "Install requirements.txt and run python SFEcogarch.py from this folder. The script regenerates the listed outputs."

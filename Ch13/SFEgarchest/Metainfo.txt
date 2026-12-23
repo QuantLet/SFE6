@@ -1,0 +1,12 @@
+Name of QuantLet: SFEgarchest
+Published in: "Statistics of Financial Markets"
+Description: "AR(1) models with GARCH, TGARCH and EGARCH errors and news impact curves for DAX and FTSE 100 returns (Table 13.4, Figure 13.8)."
+Keywords: "GARCH, TGARCH, EGARCH, news impact curve, DAX, FTSE 100, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEgarchest.py
+Output:
+  - SFEgarchest.csv
+  - SFEgarchest.pdf
+  - SFEgarchest.png
+Example: "Install requirements.txt and run python SFEgarchest.py from this folder. The script regenerates the listed outputs."

@@ -1,0 +1,10 @@
+Name of QuantLet: SFEvolForecast
+Published in: "Statistics of Financial Markets"
+Description: "QLIKE comparison of historical, EWMA, GARCH, TGARCH, HAR and VIX variance forecasts for the DAX and the S&P 500 (Table 13.5)."
+Keywords: "volatility forecast, QLIKE, HAR, VIX, Diebold-Mariano test, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEvolForecast.py
+Output:
+  - SFEvolForecast.csv
+Example: "Install requirements.txt and run python SFEvolForecast.py from this folder. The script regenerates the listed outputs."
