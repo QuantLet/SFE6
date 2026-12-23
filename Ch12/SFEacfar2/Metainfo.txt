@@ -1,0 +1,12 @@
+Name of QuantLet: SFEacfar2
+Published in: "Statistics of Financial Markets"
+Description: "Theoretical and sample autocorrelation function of four AR(2) processes (Figure 12.4)."
+Keywords: "autocorrelation function, AR(2) process, correlogram, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEacfar2.py
+Output:
+  - SFEacfar2.csv
+  - SFEacfar2.pdf
+  - SFEacfar2.png
+Example: "Install requirements.txt and run python SFEacfar2.py from this folder. The script regenerates the listed outputs."

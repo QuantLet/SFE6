@@ -1,0 +1,12 @@
+Name of QuantLet: SFEplotma1
+Published in: "Statistics of Financial Markets"
+Description: "Two realisations of an MA(1) process with beta = 0.5, n = 10 and n = 20 (Figure 12.7)."
+Keywords: "MA(1) process, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEplotma1.py
+Output:
+  - SFEplotma1.csv
+  - SFEplotma1.pdf
+  - SFEplotma1.png
+Example: "Install requirements.txt and run python SFEplotma1.py from this folder. The script regenerates the listed outputs."

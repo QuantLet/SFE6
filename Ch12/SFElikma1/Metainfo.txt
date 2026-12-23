@@ -1,0 +1,12 @@
+Name of QuantLet: SFElikma1
+Published in: "Statistics of Financial Markets"
+Description: "Exact and conditional log-likelihood functions of an MA(1) process with beta = 0.5, n = 10 and n = 20 (Figure 12.8)."
+Keywords: "MA(1) process, maximum likelihood, conditional likelihood, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFElikma1.py
+Output:
+  - SFElikma1.csv
+  - SFElikma1.pdf
+  - SFElikma1.png
+Example: "Install requirements.txt and run python SFElikma1.py from this folder. The script regenerates the listed outputs."

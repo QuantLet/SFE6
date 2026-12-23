@@ -1,0 +1,12 @@
+Name of QuantLet: SFEarimaForecast
+Published in: "Statistics of Financial Markets"
+Description: "Rolling-origin AR forecasts of DAX returns and the log VIX against zero and no-change benchmarks (Table 12.4, Figure 12.10)."
+Keywords: "autoregression, forecasting, rolling origin, Diebold-Mariano test, DAX, VIX, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEarimaForecast.py
+Output:
+  - SFEarimaForecast.csv
+  - SFEarimaForecast.pdf
+  - SFEarimaForecast.png
+Example: "Install requirements.txt and run python SFEarimaForecast.py from this folder. The script regenerates the listed outputs."

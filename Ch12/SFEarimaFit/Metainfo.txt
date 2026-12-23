@@ -1,0 +1,12 @@
+Name of QuantLet: SFEarimaFit
+Published in: "Statistics of Financial Markets"
+Description: "Order selection with AIC and BIC and residual diagnostics of ARMA models for DAX returns and the log VIX (Table 12.3, Figure 12.9)."
+Keywords: "ARMA, model selection, AIC, BIC, residual diagnostics, DAX, VIX, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEarimaFit.py
+Output:
+  - SFEarimaFit.csv
+  - SFEarimaFit.pdf
+  - SFEarimaFit.png
+Example: "Install requirements.txt and run python SFEarimaFit.py from this folder. The script regenerates the listed outputs."

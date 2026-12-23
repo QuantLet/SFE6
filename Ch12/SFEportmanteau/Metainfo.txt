@@ -1,0 +1,10 @@
+Name of QuantLet: SFEportmanteau
+Published in: "Statistics of Financial Markets"
+Description: "Size of the Box-Pierce, Ljung-Box and heteroscedasticity-robust portmanteau tests for i.i.d. and GARCH white noise (Table 12.1)."
+Keywords: "portmanteau test, Ljung-Box, Box-Pierce, GARCH, Monte Carlo simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEportmanteau.py
+Output:
+  - SFEportmanteau.csv
+Example: "Install requirements.txt and run python SFEportmanteau.py from this folder. The script regenerates the listed outputs."

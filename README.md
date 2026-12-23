@@ -17,5 +17,6 @@ Each chapter folder contains self-contained QuantLets (code, `Metainfo.txt`, `ob
 | [Ch09](Ch09/) | 9 · Exotic Options |
 | [Ch10](Ch10/) | 10 · Interest Rates and Interest Rate Derivatives |
 | [Ch11](Ch11/) | 11 · Introduction: Definitions and Concepts |
+| [Ch12](Ch12/) | 12 · ARIMA Time Series Models |
 
 QuantLets of the earlier editions are in [QuantLet/SFE](https://github.com/QuantLet/SFE).

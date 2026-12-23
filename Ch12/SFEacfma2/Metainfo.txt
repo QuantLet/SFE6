@@ -1,0 +1,12 @@
+Name of QuantLet: SFEacfma2
+Published in: "Statistics of Financial Markets"
+Description: "Theoretical and sample autocorrelation function of four MA(2) processes (Figure 12.2)."
+Keywords: "autocorrelation function, MA(2) process, correlogram, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEacfma2.py
+Output:
+  - SFEacfma2.csv
+  - SFEacfma2.pdf
+  - SFEacfma2.png
+Example: "Install requirements.txt and run python SFEacfma2.py from this folder. The script regenerates the listed outputs."
