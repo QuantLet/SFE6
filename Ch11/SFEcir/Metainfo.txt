@@ -1,0 +1,12 @@
+Name of QuantLet: SFEcir
+Published in: "Statistics of Financial Markets"
+Description: "Falling, humped and rising term structure curves of the Cox-Ingersoll-Ross model for a = b = sigma = 0.1 and short rates 0.20, 0.09, 0.01 (Figure 11.4)."
+Keywords: "CIR model, term structure, yield curve, zero-coupon bond, short rate model, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEcir.py
+Output:
+  - SFEcir.csv
+  - SFEcir.pdf
+  - SFEcir.png
+Example: "Install requirements.txt and run python SFEcir.py from this folder. The script regenerates the listed outputs."

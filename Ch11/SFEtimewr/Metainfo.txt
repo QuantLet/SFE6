@@ -1,0 +1,12 @@
+Name of QuantLet: SFEtimewr
+Published in: "Statistics of Financial Markets"
+Description: "Simulated white noise, random walk and AR(1) process with alpha = 0.9 (Figure 11.1)."
+Keywords: "white noise, random walk, AR(1) process, simulation, stochastic process, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEtimewr.py
+Output:
+  - SFEtimewr.csv
+  - SFEtimewr.pdf
+  - SFEtimewr.png
+Example: "Install requirements.txt and run python SFEtimewr.py from this folder. The script regenerates the listed outputs."

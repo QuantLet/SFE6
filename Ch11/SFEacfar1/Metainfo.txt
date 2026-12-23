@@ -1,0 +1,12 @@
+Name of QuantLet: SFEacfar1
+Published in: "Statistics of Financial Markets"
+Description: "Theoretical autocorrelation function alpha^tau of AR(1) processes and sample ACF of simulated paths for alpha = 0.5, 0.99, -0.5 (Figure 11.2)."
+Keywords: "autocorrelation function, AR(1) process, correlogram, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEacfar1.py
+Output:
+  - SFEacfar1.csv
+  - SFEacfar1.pdf
+  - SFEacfar1.png
+Example: "Install requirements.txt and run python SFEacfar1.py from this folder. The script regenerates the listed outputs."

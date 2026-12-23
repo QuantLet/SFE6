@@ -1,0 +1,11 @@
+Name of QuantLet: SFEvarianceRatio
+Published in: "Statistics of Financial Markets"
+Description: "Variance ratio test of Lo and MacKinlay with the statistic for i.i.d. increments and the heteroscedasticity-robust statistic for the DAX, the FTSE 100 and the Dow Jones, 2016-2026 (Table 11.7)."
+Keywords: "variance ratio test, random walk hypothesis, heteroscedasticity, DAX, FTSE 100, Dow Jones, real data, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Input: "observations.csv: daily adjusted closes (EODHD) of the DAX (GDAXI.INDX), the FTSE 100 (iShares ETF ISF.LSE) and the Dow Jones Industrial Average (DJI.INDX), 1 December 2016 to 30 November 2026."
+Code: SFEvarianceRatio.py
+Output:
+  - SFEvarianceRatio.csv
+Example: "Install requirements.txt and run python SFEvarianceRatio.py from this folder. The script regenerates the listed outputs."

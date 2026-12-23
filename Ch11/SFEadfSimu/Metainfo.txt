@@ -1,0 +1,10 @@
+Name of QuantLet: SFEadfSimu
+Published in: "Statistics of Financial Markets"
+Description: "Monte Carlo size and power of the augmented Dickey-Fuller test under MA(1) errors, n = 100, 5000 replications (Table 11.4)."
+Keywords: "unit root test, augmented Dickey-Fuller test, size, power, Monte Carlo simulation, MA(1), Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEadfSimu.py
+Output:
+  - SFEadfSimu.csv
+Example: "Install requirements.txt and run python SFEadfSimu.py from this folder. The script regenerates the listed outputs."
