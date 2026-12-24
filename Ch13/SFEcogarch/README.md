@@ -1,6 +1,6 @@
 # SFEcogarch
 
-Simulation, filtering and pseudo maximum likelihood estimation of a COGARCH(1,1) process at irregular times (Figure 13.14, Table 13.8).
+Simulation, filtering and pseudo maximum likelihood estimation of a COGARCH(1,1) process at irregular times (Figure 13.14, Table 13.9).
 
 Published in: Statistics of Financial Markets
 

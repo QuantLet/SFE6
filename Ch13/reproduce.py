@@ -14,7 +14,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent
 TABLES = ROOT / "tables"
 NAMES = ["SFEcogarch", "SFEmvol02", "SFEarch1qml", "SFEvolForecast", "SFEigarch", "SFEtimewn", "SFEtimegarch", "SFEtimeret", "SFEtail", "SFElshill",
-         "SFElikarch1", "SFEkurgarch", "SFElikgarch", "SFEgarchest", "SFEvolgarchest", "SFEmvol01", "SFEmvol03"]
+         "SFElikarch1", "SFEkurgarch", "SFElikgarch", "SFEgarchest", "SFEvolgarchest", "SFEmvol01", "SFEmvol03", "SFEharRV"]
 GERMAN = ["DAX", "ADIDAS", "AIRBUS", "ALLIANZ", "BASF", "BAYER", "BMW", "COMMERZBANK", "DEUTSCHE BANK", "DEUTSCHE BOERSE", "DEUTSCHE TELEKOM",
           "DHL GROUP", "EON", "HANNOVER RUECK", "INFINEON", "MERCEDES-BENZ", "MUENCHENER RUECK", "RHEINMETALL", "SAP", "SIEMENS", "VOLKSWAGEN"]
 
@@ -77,6 +77,14 @@ def main():
     assert abs(c["simulated"] - c["formula"]) < 2 * c["se"] and abs(c["simulated"] - c["fifth"]) > 20 * c["se"]
     assert abs(2 * np.exp(np.euler_gamma) - 3.5621) < 1e-4
 
+    hv = r["SFEharRV"]
+    for x in ("RV", "r2"):
+        assert hv[x, 1, "HAR-RV"]["dm"] < -4 and hv[x, 5, "HAR-RV"]["dm"] < -3 and abs(hv[x, 22, "HAR-RV"]["dm"]) < 1
+        assert all(hv[x, h, "HAR-r2"]["diff"] > 0 for h in (1, 5, 22))
+    assert abs(hv["RV", 1, "TGARCH"]["dm"]) < 1 and hv["RV", 22, "HAR-log"]["dm"] < -2.5 and abs(hv["r2", 22, "HAR-log"]["dm"]) < 1.96
+    assert min((hv["RV", h, m]["qlike"], m) for m in ("GARCH", "TGARCH", "HAR-r2", "EWMA-RV", "HAR-RV", "HAR-log") for h in (1,))[1] == "HAR-log"
+    assert abs(hv["RV", 5, "HAR-RV"]["diff2"]) < abs(hv["RV", 5, "HAR-RV"]["diff1"]) and abs(hv["RV", 1, "HAR-RV"]["diff2"]) < abs(hv["RV", 1, "HAR-RV"]["diff1"])
+
     # ---- tables
     for name, series in (("tail_german", GERMAN), ("tail_british", [ftse] + sorted(s for s in tail if s not in GERMAN and s != ftse))):
         assert len(series) == 21
@@ -102,6 +110,9 @@ def main():
         if s == dax:
             rows.append(r"\hline")
     write("forecast", rows)
+    title = {"GARCH": "GARCH(1,1)", "TGARCH": "TGARCH(1,1)", "HAR-r2": "HAR, $r_t^2$", "EWMA-RV": "EWMA, $RV_t$", "HAR-RV": "HAR, $RV_t$", "HAR-log": r"HAR, $\log RV_t$"}
+    write("har", [f"{name} & " + " & ".join(f"{number(hv['RV', h, m]['qlike'], 3)} & " + ("--" if m == "GARCH" else number(hv["RV", h, m]["dm"])) for h in (1, 5, 22)) + r" \\" + (r"\hline" if m == "HAR-r2" else "")
+                  for m, name in title.items()])
     write("descriptive", [f"{s} & " + " & ".join(number(100 * desc[s][k], d) for k, d in (("min", 2), ("max", 2), ("mean", 3), ("median", 3), ("sd", 2), ("se", 3))) + r" \\" for s in (dax, ftse)])
     write("bivariate", [f"{m} & {k} & {number(bi['ll'][m], 1)} & {number(bi['bic'][m], 1)} \\\\" for m, k in (("CCC", 7), ("DCC", 9), ("BEKK", 11))])
     rows = [f"${t}$ & {v:.2f} & " + " & ".join(f"{co[k]['median'][j]:.3f} & ({co[k]['q1'][j]:.3f}, {co[k]['q3'][j]:.3f})" for k in ("actual", "unit", "fine")) + r" \\"
@@ -152,6 +163,10 @@ def main():
          "PeakDax": number(vol[dax]["peak"][1], 1), "PeakFtse": number(vol[ftse]["peak"][1], 1), "MseKernelDax": number(100 * (vol[dax]["mse"]["kernel"] / vol[dax]["mse"]["garch"] - 1), 1),
          "MseKernelFtse": number(100 * (vol[ftse]["mse"]["kernel"] / vol[ftse]["mse"]["garch"] - 1), 1), "MseTwoDax": number(100 * (1 - vol[dax]["mse"]["two"] / vol[dax]["mse"]["garch"]), 0),
          "FcDax": number(fc[dax, 1, "GARCH"]["n"], 0), "FcSp": number(fc["S&P 500", 1, "GARCH"]["n"], 0), "VixBias": number(100 * (fc["S&P 500", 1, "VIX"]["bias"] - 1), 0),
+         "HarN": number(hv["info"]["n"], 0), "HarFc": number(hv["RV", 1, "GARCH"]["n"], 0), "HarLevel": number(100 * (hv["info"]["level"] - 1), 0), "HarVol": number(hv["info"]["vol"], 0),
+         "HarAcfRv": number(hv["info"]["acf_rv_raw"]), "HarAcfSq": number(hv["info"]["acf_r2"]), "HarGapDays": str(hv["info"]["incomplete"]),
+         "HarSqOne": number(hv["r2", 1, "HAR-RV"]["dm"]), "HarSqFive": number(hv["r2", 5, "HAR-RV"]["dm"]),
+         "HarFirst": number(-hv["RV", 1, "HAR-RV"]["diff1"], 3), "HarSecond": number(-hv["RV", 1, "HAR-RV"]["diff2"], 3),
          "Nbi": number(bi["n"], 0), "CorrBi": number(desc["corr"]), "CzeroA": raw(q[0], 3), "CzeroB": raw(q[1], 3), "CzeroC": raw(q[2], 3),
          "Aaa": raw(q[3], 3), "Aba": raw(q[4], 3), "Aab": raw(q[5], 3), "Abb": raw(q[6], 3), "Baa": raw(q[7], 3), "Bba": raw(q[8], 3), "Bab": raw(q[9], 3), "Bbb": raw(q[10], 3),
          "TAba": number(q[4] / se[4]), "TAab": number(q[5] / se[5]), "TBba": number(q[8] / se[8]), "TBab": number(q[9] / se[9]), "BekkLog": f"{bi['ll']['BEKK']:,.1f}".replace(",", r"\,"), "PerBekk": number(bi["persistence"], 3),

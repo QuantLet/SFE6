@@ -1,0 +1,10 @@
+Name of QuantLet: SFEharRV
+Published in: "Statistics of Financial Markets"
+Description: "HAR regressions with realised variances from 5-minute bitcoin prices against GARCH models of daily returns (Table 13.6)."
+Keywords: "realised volatility, HAR, GARCH, QLIKE, high-frequency data, bitcoin, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-23"
+Code: SFEharRV.py
+Output:
+  - SFEharRV.csv
+Example: "Install requirements.txt and run python SFEharRV.py from this folder. The script regenerates the listed outputs."

@@ -1,6 +1,6 @@
 # SFEmvol01
 
-Descriptive statistics of DAX and FTSE 100 returns on common trading days (Table 13.6).
+Descriptive statistics of DAX and FTSE 100 returns on common trading days (Table 13.7).
 
 Published in: Statistics of Financial Markets
 

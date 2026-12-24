@@ -7,6 +7,7 @@ Run `python reproduce.py` from this directory to regenerate the chapter figures,
 - **DAX.** Daily closes of the performance index from EODHD, 1 December 2016 to 30 November 2026; SFEigarch and SFEvolForecast use the history from December 2005.
 - **FTSE 100.** The iShares Core FTSE 100 ETF, dividend-adjusted closes (EODHD), as a proxy of the total return index. Stocks: dividend-adjusted closes (EODHD).
 - **VIX and S&P 500.** SFEvolForecast only.
+- **Bitcoin.** SFEharRV: BTC/USDT 5-minute prices of Binance, January 2018 to November 2026, reduced to daily closes and realised variances by `build_observations.py`.
 - **Returns** are log returns in percent. GARCH(p,q) has p lags of the variance and q lags of the squared errors.
 - **TGARCH** is the model of Glosten, Jagannathan and Runkle (delta = 2). Standard errors are robust (QML).
 - The fifth-edition Quantlets SFElikgarch_1/_2 are merged into SFElikgarch, SFEvolnonparest into SFEvolgarchest.
@@ -28,10 +29,11 @@ Run `python reproduce.py` from this directory to regenerate the chapter figures,
 | [SFEigarch](SFEigarch/) | Rolling GARCH(1,1) estimates and long-horizon variance forecasts for the DAX since 2005, and the effect of a structural break on the persistence (Figure 13.9). |
 | [SFEvolgarchest](SFEvolgarchest/) | GARCH(1,1) and one-sided kernel estimates of the next-day volatility of the DAX and the FTSE 100 (Figure 13.10). |
 | [SFEvolForecast](SFEvolForecast/) | QLIKE comparison of historical, EWMA, GARCH, TGARCH, HAR and VIX variance forecasts for the DAX and the S&P 500 (Table 13.5). |
-| [SFEmvol01](SFEmvol01/) | Descriptive statistics of DAX and FTSE 100 returns on common trading days (Table 13.6). |
-| [SFEmvol02](SFEmvol02/) | BEKK, CCC and DCC models for DAX and FTSE 100 returns (Table 13.7, Figures 13.11 and 13.12). |
+| [SFEharRV](SFEharRV/) | HAR regressions with realised variances from 5-minute bitcoin prices against GARCH models of daily returns (Table 13.6). |
+| [SFEmvol01](SFEmvol01/) | Descriptive statistics of DAX and FTSE 100 returns on common trading days (Table 13.7). |
+| [SFEmvol02](SFEmvol02/) | BEKK, CCC and DCC models for DAX and FTSE 100 returns (Table 13.8, Figures 13.11 and 13.12). |
 | [SFEmvol03](SFEmvol03/) | Simulated variances and covariance of a bivariate BEKK model and of two independent GARCH processes (Figure 13.13). |
-| [SFEcogarch](SFEcogarch/) | Simulation, filtering and pseudo maximum likelihood estimation of a COGARCH(1,1) process at irregular times (Figure 13.14, Table 13.8). |
+| [SFEcogarch](SFEcogarch/) | Simulation, filtering and pseudo maximum likelihood estimation of a COGARCH(1,1) process at irregular times (Figure 13.14, Table 13.9). |
 
 ## Checking answers
 

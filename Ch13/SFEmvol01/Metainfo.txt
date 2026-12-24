@@ -1,6 +1,6 @@
 Name of QuantLet: SFEmvol01
 Published in: "Statistics of Financial Markets"
-Description: "Descriptive statistics of DAX and FTSE 100 returns on common trading days (Table 13.6)."
+Description: "Descriptive statistics of DAX and FTSE 100 returns on common trading days (Table 13.7)."
 Keywords: "descriptive statistics, DAX, FTSE 100, Python"
 Author: "Daniel Traian Pele"
 Date: "2026-12-23"

@@ -1,4 +1,4 @@
-"""Descriptive statistics of DAX and FTSE 100 returns on common trading days (Section 13.4.5, Table 13.6).
+"""Descriptive statistics of DAX and FTSE 100 returns on common trading days (Section 13.4.5, Table 13.7).
 
 Daily log returns, December 2016 - November 2026 (EODHD; FTSE 100 represented by the iShares ETF). Returns are computed from the
 closing values of days on which both markets were open.

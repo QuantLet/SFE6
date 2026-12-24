@@ -1,4 +1,4 @@
-"""Bivariate GARCH models for DAX and FTSE 100 returns: BEKK, CCC and DCC (Section 13.4.5, Table 13.7, Figures 13.11, 13.12).
+"""Bivariate GARCH models for DAX and FTSE 100 returns: BEKK, CCC and DCC (Section 13.4.5, Table 13.8, Figures 13.11, 13.12).
 
 Daily log returns in percent on common trading days, December 2016 - November 2026 (EODHD; FTSE 100 represented by the iShares
 ETF), centred. BEKK: H_t = C0 C0' + A' e e' A + B' H_(t-1) B with C0 lower triangular (11 parameters), Gaussian QML from several

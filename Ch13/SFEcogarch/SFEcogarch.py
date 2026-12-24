@@ -1,4 +1,4 @@
-"""Simulation and pseudo maximum likelihood estimation of a COGARCH(1,1) process (Section 13.5.3, Figure 13.14, Table 13.8).
+"""Simulation and pseudo maximum likelihood estimation of a COGARCH(1,1) process (Section 13.5.3, Figure 13.14, Table 13.9).
 
 Driving process: compound Poisson process with standard normal jumps and rate 1 per day, so that E[L(1)] = 0 and E[L(1)^2] = 1.
 Parameters beta = 0.08, eta = 0.10, varphi = 0.06; stationary variance beta / (eta - varphi) = 2. Between jumps the variance

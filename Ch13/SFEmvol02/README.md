@@ -1,6 +1,6 @@
 # SFEmvol02
 
-BEKK, CCC and DCC models for DAX and FTSE 100 returns (Table 13.7, Figures 13.11 and 13.12).
+BEKK, CCC and DCC models for DAX and FTSE 100 returns (Table 13.8, Figures 13.11 and 13.12).
 
 Published in: Statistics of Financial Markets
 
