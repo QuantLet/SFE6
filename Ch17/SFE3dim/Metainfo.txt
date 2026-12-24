@@ -1,0 +1,11 @@
+Name of QuantLet: SFE3dim
+Published in: "Statistics of Financial Markets"
+Description: "Scatterplots of the GARCH residuals of three German stocks and of their ranks (Figure 17.12)."
+Keywords: "scatterplot, GARCH, residuals, copula, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFE3dim.py
+Output:
+  - SFE3dim.pdf
+  - SFE3dim.png
+Example: "Install requirements.txt and run python SFE3dim.py from this folder. The script regenerates the listed outputs."

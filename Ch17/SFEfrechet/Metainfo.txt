@@ -1,0 +1,11 @@
+Name of QuantLet: SFEfrechet
+Published in: "Statistics of Financial Markets"
+Description: "Frechet-Hoeffding bounds and product copula (Figure 17.2)."
+Keywords: "copula, Frechet-Hoeffding bounds, independence, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEfrechet.py
+Output:
+  - SFEfrechet.pdf
+  - SFEfrechet.png
+Example: "Install requirements.txt and run python SFEfrechet.py from this folder. The script regenerates the listed outputs."

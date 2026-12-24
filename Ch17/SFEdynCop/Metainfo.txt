@@ -1,0 +1,12 @@
+Name of QuantLet: SFEdynCop
+Published in: "Statistics of Financial Markets"
+Description: "Copula parameters and tail dependence in moving windows of 250 days (Figure 17.10)."
+Keywords: "copula, time-varying dependence, Kendall's tau, tail dependence, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEdynCop.py
+Output:
+  - SFEdynCop.csv
+  - SFEdynCop.pdf
+  - SFEdynCop.png
+Example: "Install requirements.txt and run python SFEdynCop.py from this folder. The script regenerates the listed outputs."

@@ -1,0 +1,11 @@
+Name of QuantLet: SFEtMC
+Published in: "Statistics of Financial Markets"
+Description: "Monte Carlo sample of a three-dimensional t copula (Figure 17.7)."
+Keywords: "copula, t copula, Monte Carlo, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEtMC.py
+Output:
+  - SFEtMC.pdf
+  - SFEtMC.png
+Example: "Install requirements.txt and run python SFEtMC.py from this folder. The script regenerates the listed outputs."

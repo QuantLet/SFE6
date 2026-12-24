@@ -1,0 +1,12 @@
+Name of QuantLet: SFEVaRcopulaSIM2ptv
+Published in: "Statistics of Financial Markets"
+Description: "Backtest of the Value at Risk of two stocks with five time-varying copulae and two types of margins (Table 17.6, Figure 17.11)."
+Keywords: "copula, Value at Risk, backtesting, GARCH, filtered historical simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEVaRcopulaSIM2ptv.py
+Output:
+  - SFEVaRcopulaSIM2ptv.csv
+  - SFEVaRcopulaSIM2ptv.pdf
+  - SFEVaRcopulaSIM2ptv.png
+Example: "Install requirements.txt and run python SFEVaRcopulaSIM2ptv.py from this folder. The script regenerates the listed outputs."

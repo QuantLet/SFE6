@@ -1,0 +1,11 @@
+Name of QuantLet: SFEtCop
+Published in: "Statistics of Financial Markets"
+Description: "Density and distribution function of the t copula (Figure 17.4)."
+Keywords: "copula, t copula, density, tail dependence, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEtCop.py
+Output:
+  - SFEtCop.pdf
+  - SFEtCop.png
+Example: "Install requirements.txt and run python SFEtCop.py from this folder. The script regenerates the listed outputs."

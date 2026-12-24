@@ -1,0 +1,11 @@
+Name of QuantLet: SFEclaytonMC
+Published in: "Statistics of Financial Markets"
+Description: "Monte Carlo sample of the Clayton copula with uniform and normal margins (Figure 17.6)."
+Keywords: "copula, Clayton copula, Monte Carlo, conditional inversion, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEclaytonMC.py
+Output:
+  - SFEclaytonMC.pdf
+  - SFEclaytonMC.png
+Example: "Install requirements.txt and run python SFEclaytonMC.py from this folder. The script regenerates the listed outputs."

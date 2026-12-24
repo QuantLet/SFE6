@@ -1,0 +1,12 @@
+Name of QuantLet: SFEVaRHAC
+Published in: "Statistics of Financial Markets"
+Description: "Backtest of the Value at Risk of three stocks with simple and hierarchical Gumbel copulae (Table 17.7, Figure 17.13)."
+Keywords: "copula, hierarchical Archimedean copula, Gumbel copula, Value at Risk, backtesting, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEVaRHAC.py
+Output:
+  - SFEVaRHAC.csv
+  - SFEVaRHAC.pdf
+  - SFEVaRHAC.png
+Example: "Install requirements.txt and run python SFEVaRHAC.py from this folder. The script regenerates the listed outputs."

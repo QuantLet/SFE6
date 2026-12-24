@@ -1,0 +1,12 @@
+Name of QuantLet: SFEtailDep
+Published in: "Statistics of Financial Markets"
+Description: "Lower and upper tail dependence of four pairs of assets and fitted copulae (Table 17.2, Figure 17.5)."
+Keywords: "copula, tail dependence, GARCH, bitcoin, ether, bootstrap, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEtailDep.py
+Output:
+  - SFEtailDep.csv
+  - SFEtailDep.pdf
+  - SFEtailDep.png
+Example: "Install requirements.txt and run python SFEtailDep.py from this folder. The script regenerates the listed outputs."

@@ -1,0 +1,11 @@
+Name of QuantLet: SFEresDens
+Published in: "Statistics of Financial Markets"
+Description: "Kernel density estimates of the GARCH residuals of ThyssenKrupp and Volkswagen (Figure 17.8)."
+Keywords: "kernel density, GARCH, residuals, normal distribution, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEresDens.py
+Output:
+  - SFEresDens.pdf
+  - SFEresDens.png
+Example: "Install requirements.txt and run python SFEresDens.py from this folder. The script regenerates the listed outputs."

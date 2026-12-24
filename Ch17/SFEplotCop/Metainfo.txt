@@ -1,0 +1,11 @@
+Name of QuantLet: SFEplotCop
+Published in: "Statistics of Financial Markets"
+Description: "Contours of bivariate densities with Gaussian, Clayton, Frank and Gumbel copulae and equal Kendall's tau (Figure 17.1)."
+Keywords: "copula, density, contour, Kendall's tau, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEplotCop.py
+Output:
+  - SFEplotCop.pdf
+  - SFEplotCop.png
+Example: "Install requirements.txt and run python SFEplotCop.py from this folder. The script regenerates the listed outputs."
