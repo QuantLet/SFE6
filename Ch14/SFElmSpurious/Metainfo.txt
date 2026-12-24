@@ -1,0 +1,10 @@
+Name of QuantLet: SFElmSpurious
+Published in: "Statistics of Financial Markets"
+Description: "Split-sample, KPSS and Phillips-Perron tests of long memory against spurious long memory (Table 14.7)."
+Keywords: "long memory, structural break, KPSS test, Phillips-Perron test, realised variance, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFElmSpurious.py
+Output:
+  - SFElmSpurious.csv
+Example: "Install requirements.txt and run python SFElmSpurious.py from this folder. The script regenerates the listed outputs."

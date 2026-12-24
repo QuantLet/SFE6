@@ -1,0 +1,12 @@
+Name of QuantLet: SFECondVola
+Published in: "Statistics of Financial Markets"
+Description: "GARCH, FIGARCH, HYGARCH, APARCH and FIAPARCH models with Student-t innovations for four return series (Table 14.8, Figure 14.5)."
+Keywords: "GARCH, FIGARCH, HYGARCH, FIAPARCH, conditional volatility, maximum likelihood, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFECondVola.py
+Output:
+  - SFECondVola.csv
+  - SFECondVola.pdf
+  - SFECondVola.png
+Example: "Install requirements.txt and run python SFECondVola.py from this folder. The script regenerates the listed outputs."

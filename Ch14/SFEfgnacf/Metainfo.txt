@@ -1,0 +1,12 @@
+Name of QuantLet: SFEfgnacf
+Published in: "Statistics of Financial Markets"
+Description: "Fractional Gaussian noise with H = 0.2 and H = 0.8: paths, sample and theoretical autocorrelations (Figure 14.2)."
+Keywords: "fractional Gaussian noise, autocorrelation function, long memory, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEfgnacf.py
+Output:
+  - SFEfgnacf.csv
+  - SFEfgnacf.pdf
+  - SFEfgnacf.png
+Example: "Install requirements.txt and run python SFEfgnacf.py from this folder. The script regenerates the listed outputs."

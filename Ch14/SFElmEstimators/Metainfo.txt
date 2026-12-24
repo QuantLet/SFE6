@@ -1,0 +1,10 @@
+Name of QuantLet: SFElmEstimators
+Published in: "Statistics of Financial Markets"
+Description: "Bias and root mean squared error of the GPH, local Whittle and exact maximum likelihood estimators of d (Table 14.3)."
+Keywords: "long memory, GPH estimator, local Whittle estimator, maximum likelihood, Monte Carlo, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFElmEstimators.py
+Output:
+  - SFElmEstimators.csv
+Example: "Install requirements.txt and run python SFElmEstimators.py from this folder. The script regenerates the listed outputs."

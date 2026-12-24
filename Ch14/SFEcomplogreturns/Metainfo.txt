@@ -1,0 +1,12 @@
+Name of QuantLet: SFEcomplogreturns
+Published in: "Statistics of Financial Markets"
+Description: "Daily log returns of the FTSE 100, Bayer, Siemens and Volkswagen, December 2016 to November 2026 (Figure 14.4)."
+Keywords: "log returns, FTSE 100, DAX, volatility clustering, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEcomplogreturns.py
+Output:
+  - SFEcomplogreturns.csv
+  - SFEcomplogreturns.pdf
+  - SFEcomplogreturns.png
+Example: "Install requirements.txt and run python SFEcomplogreturns.py from this folder. The script regenerates the listed outputs."

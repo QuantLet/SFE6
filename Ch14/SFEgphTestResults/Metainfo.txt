@@ -1,0 +1,10 @@
+Name of QuantLet: SFEgphTestResults
+Published in: "Statistics of Financial Markets"
+Description: "GPH and local Whittle estimates of the memory parameter of absolute and squared returns (Table 14.6)."
+Keywords: "long memory, GPH estimator, local Whittle estimator, volatility, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEgphTestResults.py
+Output:
+  - SFEgphTestResults.csv
+Example: "Install requirements.txt and run python SFEgphTestResults.py from this folder. The script regenerates the listed outputs."

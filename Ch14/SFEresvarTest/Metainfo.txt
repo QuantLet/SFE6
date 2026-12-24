@@ -1,0 +1,10 @@
+Name of QuantLet: SFEresvarTest
+Published in: "Statistics of Financial Markets"
+Description: "V/S and Lobato-Robinson tests for long memory in absolute and squared returns (Table 14.5)."
+Keywords: "long memory, rescaled variance test, Lobato-Robinson test, volatility, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEresvarTest.py
+Output:
+  - SFEresvarTest.csv
+Example: "Install requirements.txt and run python SFEresvarTest.py from this folder. The script regenerates the listed outputs."

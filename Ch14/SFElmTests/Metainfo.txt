@@ -1,0 +1,10 @@
+Name of QuantLet: SFElmTests
+Published in: "Statistics of Financial Markets"
+Description: "Monte Carlo study of the size and power of the R/S, V/S and Lobato-Robinson tests for long memory (Table 14.2)."
+Keywords: "long memory, rescaled range, rescaled variance test, Lobato-Robinson test, Monte Carlo, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFElmTests.py
+Output:
+  - SFElmTests.csv
+Example: "Install requirements.txt and run python SFElmTests.py from this folder. The script regenerates the listed outputs."

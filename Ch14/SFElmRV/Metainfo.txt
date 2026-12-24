@@ -1,0 +1,12 @@
+Name of QuantLet: SFElmRV
+Published in: "Statistics of Financial Markets"
+Description: "Long memory of the realised variance of bitcoin and forecasts with ARFIMA, HAR and AR models (Table 14.9, Figure 14.6)."
+Keywords: "long memory, realised variance, bitcoin, ARFIMA, HAR model, forecast, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFElmRV.py
+Output:
+  - SFElmRV.csv
+  - SFElmRV.pdf
+  - SFElmRV.png
+Example: "Install requirements.txt and run python SFElmRV.py from this folder. The script regenerates the listed outputs."

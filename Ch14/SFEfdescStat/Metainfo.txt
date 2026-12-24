@@ -1,0 +1,10 @@
+Name of QuantLet: SFEfdescStat
+Published in: "Statistics of Financial Markets"
+Description: "Descriptive statistics of the returns of the FTSE 100, Bayer, Siemens and Volkswagen (Table 14.4)."
+Keywords: "descriptive statistics, kurtosis, Ljung-Box test, FTSE 100, DAX, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEfdescStat.py
+Output:
+  - SFEfdescStat.csv
+Example: "Install requirements.txt and run python SFEfdescStat.py from this folder. The script regenerates the listed outputs."

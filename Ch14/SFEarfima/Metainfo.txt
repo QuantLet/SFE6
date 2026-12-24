@@ -1,0 +1,12 @@
+Name of QuantLet: SFEarfima
+Published in: "Statistics of Financial Markets"
+Description: "ARFIMA(1,d,1) processes with d = 0.4 and d = -0.4: paths, sample and theoretical autocorrelations (Figure 14.3)."
+Keywords: "ARFIMA, fractional integration, autocorrelation function, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEarfima.py
+Output:
+  - SFEarfima.csv
+  - SFEarfima.pdf
+  - SFEarfima.png
+Example: "Install requirements.txt and run python SFEarfima.py from this folder. The script regenerates the listed outputs."
