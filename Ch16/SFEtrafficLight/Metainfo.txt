@@ -1,0 +1,12 @@
+Name of QuantLet: SFEtrafficLight
+Published in: "Statistics of Financial Markets"
+Description: "Traffic light approach: exact probabilities of the zones and exceedances of a bond portfolio since 1987 (Table 16.2, Figure 16.4)."
+Keywords: "traffic light, Basel, Value at Risk, binomial distribution, estimation risk, backtesting, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEtrafficLight.py
+Output:
+  - SFEtrafficLight.csv
+  - SFEtrafficLight.pdf
+  - SFEtrafficLight.png
+Example: "Install requirements.txt and run python SFEtrafficLight.py from this folder. The script regenerates the listed outputs."

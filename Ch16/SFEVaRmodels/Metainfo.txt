@@ -1,0 +1,12 @@
+Name of QuantLet: SFEVaRmodels
+Published in: "Statistics of Financial Markets"
+Description: "Backtest of six models for Value at Risk and expected shortfall: bonds, stocks and bitcoin (Table 16.5, Figure 16.5)."
+Keywords: "Value at Risk, expected shortfall, GARCH, filtered historical simulation, unconditional coverage, backtesting, bitcoin, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEVaRmodels.py
+Output:
+  - SFEVaRmodels.csv
+  - SFEVaRmodels.pdf
+  - SFEVaRmodels.png
+Example: "Install requirements.txt and run python SFEVaRmodels.py from this folder. The script regenerates the listed outputs."

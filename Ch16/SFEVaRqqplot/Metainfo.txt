@@ -1,0 +1,12 @@
+Name of QuantLet: SFEVaRqqplot
+Published in: "Statistics of Financial Markets"
+Description: "Normal QQ plots of the change in value of a bond portfolio divided by its VaR forecast, 1994 and 2022 (Figure 16.2)."
+Keywords: "Value at Risk, QQ plot, backtesting, normal distribution, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEVaRqqplot.py
+Output:
+  - SFEVaRqqplot.csv
+  - SFEVaRqqplot.pdf
+  - SFEVaRqqplot.png
+Example: "Install requirements.txt and run python SFEVaRqqplot.py from this folder. The script regenerates the listed outputs."

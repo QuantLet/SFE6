@@ -1,0 +1,10 @@
+Name of QuantLet: SFEVaResTest
+Published in: "Statistics of Financial Markets"
+Description: "Test of the expected shortfall above a threshold for RMA and EMA forecasts (Table 16.4)."
+Keywords: "expected shortfall, hypothesis test, backtesting, bonds, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEVaResTest.py
+Output:
+  - SFEVaResTest.csv
+Example: "Install requirements.txt and run python SFEVaResTest.py from this folder. The script regenerates the listed outputs."

@@ -1,0 +1,12 @@
+Name of QuantLet: SFEVaRbank
+Published in: "Statistics of Financial Markets"
+Description: "RMA and EMA forecasts of the Value at Risk of a bond portfolio, 1993-1995 and 2021-2023 (Figure 16.1)."
+Keywords: "Value at Risk, delta-normal model, moving average, bonds, backtesting, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEVaRbank.py
+Output:
+  - SFEVaRbank.csv
+  - SFEVaRbank.pdf
+  - SFEVaRbank.png
+Example: "Install requirements.txt and run python SFEVaRbank.py from this folder. The script regenerates the listed outputs."
