@@ -1,0 +1,12 @@
+Name of QuantLet: SFEgarchOptions
+Published in: "Statistics of Financial Markets"
+Description: "GARCH and TGARCH option prices against Black-Scholes prices in a simulation (Table 15.2, Figure 15.5)."
+Keywords: "GARCH, TGARCH, option pricing, Monte Carlo, implied volatility, risk neutral measure, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEgarchOptions.py
+Output:
+  - SFEgarchOptions.csv
+  - SFEgarchOptions.pdf
+  - SFEgarchOptions.png
+Example: "Install requirements.txt and run python SFEgarchOptions.py from this folder. The script regenerates the listed outputs."

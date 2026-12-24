@@ -1,0 +1,10 @@
+Name of QuantLet: SFEgarchM
+Published in: "Statistics of Financial Markets"
+Description: "GARCH-M and TGARCH-M models for the daily returns of the DAX and of bitcoin (Table 15.3)."
+Keywords: "GARCH in mean, TGARCH, quasi maximum likelihood, DAX, bitcoin, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEgarchM.py
+Output:
+  - SFEgarchM.csv
+Example: "Install requirements.txt and run python SFEgarchM.py from this folder. The script regenerates the listed outputs."

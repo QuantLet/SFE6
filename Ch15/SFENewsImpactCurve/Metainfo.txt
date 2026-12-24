@@ -1,0 +1,12 @@
+Name of QuantLet: SFENewsImpactCurve
+Published in: "Statistics of Financial Markets"
+Description: "Local linear estimates of the news impact curve of the DAX and of bitcoin (Figure 15.4)."
+Keywords: "news impact curve, leverage effect, local polynomial regression, DAX, bitcoin, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFENewsImpactCurve.py
+Output:
+  - SFENewsImpactCurve.csv
+  - SFENewsImpactCurve.pdf
+  - SFENewsImpactCurve.png
+Example: "Install requirements.txt and run python SFENewsImpactCurve.py from this folder. The script regenerates the listed outputs."

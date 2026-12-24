@@ -1,0 +1,10 @@
+Name of QuantLet: SFElpCompare
+Published in: "Statistics of Financial Markets"
+Description: "Bias and mean squared error of the direct and the residual-based local linear estimator of the conditional variance (Table 15.1)."
+Keywords: "local polynomial regression, conditional variance, Monte Carlo, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFElpCompare.py
+Output:
+  - SFElpCompare.csv
+Example: "Install requirements.txt and run python SFElpCompare.py from this folder. The script regenerates the listed outputs."

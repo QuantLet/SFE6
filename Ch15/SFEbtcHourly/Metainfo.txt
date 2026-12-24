@@ -1,0 +1,12 @@
+Name of QuantLet: SFEbtcHourly
+Published in: "Statistics of Financial Markets"
+Description: "Hourly prices and returns of bitcoin, January 2022 to November 2026 (Figure 15.1)."
+Keywords: "bitcoin, high-frequency data, returns, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEbtcHourly.py
+Output:
+  - SFEbtcHourly.csv
+  - SFEbtcHourly.pdf
+  - SFEbtcHourly.png
+Example: "Install requirements.txt and run python SFEbtcHourly.py from this folder. The script regenerates the listed outputs."

@@ -1,0 +1,12 @@
+Name of QuantLet: SFEdaxReturnDistribution
+Published in: "Statistics of Financial Markets"
+Description: "Kernel density of the daily DAX returns and of a normal distribution (Figure 15.3)."
+Keywords: "kernel density estimation, DAX, returns, normal distribution, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEdaxReturnDistribution.py
+Output:
+  - SFEdaxReturnDistribution.csv
+  - SFEdaxReturnDistribution.pdf
+  - SFEdaxReturnDistribution.png
+Example: "Install requirements.txt and run python SFEdaxReturnDistribution.py from this folder. The script regenerates the listed outputs."

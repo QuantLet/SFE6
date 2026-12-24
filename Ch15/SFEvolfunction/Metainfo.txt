@@ -1,0 +1,12 @@
+Name of QuantLet: SFEvolfunction
+Published in: "Statistics of Financial Markets"
+Description: "Local linear estimates of the conditional variance function of bitcoin and of the EUR/USD exchange rate (Figure 15.2)."
+Keywords: "local polynomial regression, conditional variance, volatility smile, bitcoin, exchange rate, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-24"
+Code: SFEvolfunction.py
+Output:
+  - SFEvolfunction.csv
+  - SFEvolfunction.pdf
+  - SFEvolfunction.png
+Example: "Install requirements.txt and run python SFEvolfunction.py from this folder. The script regenerates the listed outputs."
