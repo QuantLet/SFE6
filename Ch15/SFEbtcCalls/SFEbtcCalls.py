@@ -7,6 +7,9 @@ parameters of SFEgarchM (estimated from September 2022 to August 2026; for compa
 BS-hist: standard deviation of the last 250 daily returns. BS-implied: median implied volatility of the trades close to the money
 with the nearest expiry on the previous trading day.
 
+The trades are not distributed with the Quantlet, because Deribit does not allow the publication of its market data; if trades.csv is
+missing, download_trades.py retrieves it (about 15 seconds). SFEbtcCalls.csv contains the mean losses and biases of Table 15.5.
+
 Author: Daniel Traian Pele
 """
 import csv
@@ -20,6 +23,8 @@ from pathlib import Path
 import numpy as np
 from scipy.optimize import brentq
 from scipy.special import ndtr
+
+import download_trades
 
 OUTPUT = Path(__file__).resolve().parent
 sys.path.insert(0, str(OUTPUT.parent / "SFEgarchM"))
@@ -41,6 +46,8 @@ def bs(m, s):
 def trades():
     day, basis = defaultdict(dict), defaultdict(list)
     rows = []
+    if not (OUTPUT / "trades.csv").exists():
+        download_trades.main()
     with (OUTPUT / "trades.csv").open() as f:
         for r in csv.DictReader(f):
             t = datetime.strptime(r["time_utc"], "%Y-%m-%d %H:%M:%S")
@@ -191,8 +198,10 @@ def main():
     figure(out)
     with (OUTPUT / "SFEbtcCalls.csv").open("w", newline="") as f:
         c = csv.writer(f)
-        c.writerow(["date", "days", "K/F", *("iv_" + k for k in out["iv"])])
-        c.writerows([[d, round(t, 2), round(m, 4), *(round(float(v), 4) for v in iv)] for d, t, m, *iv in zip(out["date"], out["tau"], out["M"], *out["iv"].values())])
+        columns = ["n", *METHODS, *("bias " + m for m in METHODS)]
+        c.writerow(["days", "K/F", *columns])
+        for g, q in out["cells"].items():
+            c.writerow([*(("all", "all") if g == "all" else (f"{a}-{b}" for a, b in g)), *(round(float(q[k]), 4) for k in columns)])
     return out
 
 

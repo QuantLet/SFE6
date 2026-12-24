@@ -5,7 +5,7 @@ Run `python reproduce.py` from this directory to regenerate the chapter figures,
 ## Data and conventions
 
 - **Bitcoin.** BTC/USDT from Binance: hourly prices from January 2022 (SFEbtcHourly, SFEvolfunction) and daily prices at 16:00 UTC from January 2018 to November 2026 (SFEgarchM, SFEbtcCalls).
-- **Bitcoin calls.** Public transaction history of Deribit, weekdays from September to November 2026, 15:00 to 17:00 UTC (`SFEbtcCalls/trades.csv`).
+- **Bitcoin calls.** Public transaction history of Deribit, weekdays from September to November 2026, 15:00 to 17:00 UTC (not distributed because of the terms of Deribit; `SFEbtcCalls/download_trades.py` retrieves them, automatically if they are missing).
 - **DAX.** Daily closes, December 2016 to November 2026. **EUR/USD.** Daily rates of FRED (DEXUSEU), same period.
 - **Returns** are simple returns in percent, as in the option pricing model of Section 15.5. Kernel estimates use the quartic kernel. Seed 2026.
 - Table 15.4 and the first two columns of Table 15.3 are results of Härdle and Hafner (2000) that are not recomputed.
