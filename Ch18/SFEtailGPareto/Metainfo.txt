@@ -1,0 +1,12 @@
+Name of QuantLet: SFEtailGPareto
+Published in: "Statistics of Financial Markets"
+Description: "Excesses of the portfolio losses: GPD estimation, PP plot and QQ plot (Figure 18.12)."
+Keywords: "generalised Pareto distribution, peaks over threshold, expected shortfall, Value at Risk, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEtailGPareto.py
+Output:
+  - SFEtailGPareto.csv
+  - SFEtailGPareto.pdf
+  - SFEtailGPareto.png
+Example: "Install requirements.txt and run python SFEtailGPareto.py from this folder. The script regenerates the listed outputs."

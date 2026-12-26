@@ -1,0 +1,11 @@
+Name of QuantLet: SFEMeanExcessFun
+Published in: "Statistics of Financial Markets"
+Description: "Empirical mean excess function and the functions implied by the POT and Hill estimators (Figure 18.13)."
+Keywords: "mean excess function, peaks over threshold, Hill estimator, bitcoin, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEMeanExcessFun.py
+Output:
+  - SFEMeanExcessFun.pdf
+  - SFEMeanExcessFun.png
+Example: "Install requirements.txt and run python SFEMeanExcessFun.py from this folder. The script regenerates the listed outputs."

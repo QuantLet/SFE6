@@ -1,0 +1,11 @@
+Name of QuantLet: SFEevt1
+Published in: "Statistics of Financial Markets"
+Description: "Densities of the Gumbel, Frechet and Weibull distributions (Figure 18.6)."
+Keywords: "extreme value distribution, Gumbel, Frechet, Weibull, density, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEevt1.py
+Output:
+  - SFEevt1.pdf
+  - SFEevt1.png
+Example: "Install requirements.txt and run python SFEevt1.py from this folder. The script regenerates the listed outputs."

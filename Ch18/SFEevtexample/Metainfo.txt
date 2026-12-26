@@ -1,0 +1,9 @@
+Name of QuantLet: SFEevtexample
+Published in: "Statistics of Financial Markets"
+Description: "Illustration of block maxima and of excesses over a threshold (Figures 18.5 and 18.10)."
+Keywords: "extreme value theory, block maxima, peaks over threshold, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEevtexample.py
+Output:
+Example: "Install requirements.txt and run python SFEevtexample.py from this folder. The script regenerates the listed outputs."

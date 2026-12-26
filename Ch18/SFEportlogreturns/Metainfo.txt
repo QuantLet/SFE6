@@ -1,0 +1,12 @@
+Name of QuantLet: SFEportlogreturns
+Published in: "Statistics of Financial Markets"
+Description: "Daily log returns of four stocks and their portfolio, summary statistics (Table 18.1, Figure 18.2)."
+Keywords: "log returns, portfolio, summary statistics, kurtosis, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEportlogreturns.py
+Output:
+  - SFEportlogreturns.csv
+  - SFEportlogreturns.pdf
+  - SFEportlogreturns.png
+Example: "Install requirements.txt and run python SFEportlogreturns.py from this folder. The script regenerates the listed outputs."

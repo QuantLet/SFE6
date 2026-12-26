@@ -1,0 +1,11 @@
+Name of QuantLet: SFEclose
+Published in: "Statistics of Financial Markets"
+Description: "Closing prices of Bayer, BMW, Siemens and Volkswagen (Figure 18.1); data of all Quantlets of the chapter."
+Keywords: "stock prices, DAX, data, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEclose.py
+Output:
+  - SFEclose.pdf
+  - SFEclose.png
+Example: "Install requirements.txt and run python SFEclose.py from this folder. The script regenerates the listed outputs."

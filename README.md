@@ -23,5 +23,6 @@ Each chapter folder contains self-contained QuantLets (code, `Metainfo.txt`, `ob
 | [Ch15](Ch15/) | 15 · Non-Parametric and Flexible Time Series Estimators |
 | [Ch16](Ch16/) | 16 · Value at Risk and Backtesting |
 | [Ch17](Ch17/) | 17 · Copulae and Value at Risk |
+| [Ch18](Ch18/) | 18 · Statistics of Extreme Risks |
 
 QuantLets of the earlier editions are in [QuantLet/SFE](https://github.com/QuantLet/SFE).

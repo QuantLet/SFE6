@@ -1,0 +1,11 @@
+Name of QuantLet: SFEgpdist
+Published in: "Statistics of Financial Markets"
+Description: "Densities of the generalised Pareto distribution (Figure 18.11)."
+Keywords: "generalised Pareto distribution, density, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEgpdist.py
+Output:
+  - SFEgpdist.pdf
+  - SFEgpdist.png
+Example: "Install requirements.txt and run python SFEgpdist.py from this folder. The script regenerates the listed outputs."

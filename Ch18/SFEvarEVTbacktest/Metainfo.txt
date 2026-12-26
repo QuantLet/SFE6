@@ -1,0 +1,12 @@
+Name of QuantLet: SFEvarEVTbacktest
+Published in: "Statistics of Financial Markets"
+Description: "Backtest of nine models for Value at Risk and expected shortfall: stocks, S&P 500 and bitcoin (Table 18.3, Figure 18.15)."
+Keywords: "backtesting, Value at Risk, GARCH, extreme value theory, expected shortfall, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEvarEVTbacktest.py
+Output:
+  - SFEvarEVTbacktest.csv
+  - SFEvarEVTbacktest.pdf
+  - SFEvarEVTbacktest.png
+Example: "Install requirements.txt and run python SFEvarEVTbacktest.py from this folder. The script regenerates the listed outputs."

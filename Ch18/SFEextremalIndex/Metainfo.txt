@@ -1,0 +1,12 @@
+Name of QuantLet: SFEextremalIndex
+Published in: "Statistics of Financial Markets"
+Description: "Extremal index of losses and GARCH residuals, declustering, extremal index of an ARCH(1) process (Figure 18.17)."
+Keywords: "extremal index, clusters, declustering, ARCH, GARCH, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEextremalIndex.py
+Output:
+  - SFEextremalIndex.csv
+  - SFEextremalIndex.pdf
+  - SFEextremalIndex.png
+Example: "Install requirements.txt and run python SFEextremalIndex.py from this folder. The script regenerates the listed outputs."

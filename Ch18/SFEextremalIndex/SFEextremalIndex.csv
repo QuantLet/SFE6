@@ -1,0 +1,5 @@
+series,level,blocks,intervals
+losses,95,0.6014,0.3380
+losses,99,0.7628,0.3273
+GARCH residuals,95,0.9628,0.9693
+GARCH residuals,99,1.0000,0.9670

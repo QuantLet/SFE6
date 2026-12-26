@@ -1,0 +1,11 @@
+Name of QuantLet: SFEvarEVTparams
+Published in: "Statistics of Financial Markets"
+Description: "Parameters of the block maxima, POT and Hill models in moving windows (Figure 18.16)."
+Keywords: "moving window, tail index, GEV distribution, generalised Pareto distribution, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEvarEVTparams.py
+Output:
+  - SFEvarEVTparams.pdf
+  - SFEvarEVTparams.png
+Example: "Install requirements.txt and run python SFEvarEVTparams.py from this folder. The script regenerates the listed outputs."

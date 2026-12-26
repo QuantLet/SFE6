@@ -1,0 +1,11 @@
+Name of QuantLet: SFEdenport
+Published in: "Statistics of Financial Markets"
+Description: "Relative frequency of large losses and gains on logarithmic scales (Figure 18.4)."
+Keywords: "exceedance probability, heavy tails, log-log plot, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEdenport.py
+Output:
+  - SFEdenport.pdf
+  - SFEdenport.png
+Example: "Install requirements.txt and run python SFEdenport.py from this folder. The script regenerates the listed outputs."

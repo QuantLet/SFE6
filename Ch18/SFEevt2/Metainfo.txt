@@ -1,0 +1,11 @@
+Name of QuantLet: SFEevt2
+Published in: "Statistics of Financial Markets"
+Description: "PP plots of pseudo random numbers with extreme value distributions (Figure 18.7)."
+Keywords: "PP plot, extreme value distribution, simulation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEevt2.py
+Output:
+  - SFEevt2.pdf
+  - SFEevt2.png
+Example: "Install requirements.txt and run python SFEevt2.py from this folder. The script regenerates the listed outputs."

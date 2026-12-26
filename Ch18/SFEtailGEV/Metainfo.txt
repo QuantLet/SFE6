@@ -1,0 +1,12 @@
+Name of QuantLet: SFEtailGEV
+Published in: "Statistics of Financial Markets"
+Description: "Block maxima of the portfolio losses: GEV estimation, PP plot and QQ plot (Figure 18.8)."
+Keywords: "GEV distribution, block maxima, maximum likelihood, Value at Risk, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-26"
+Code: SFEtailGEV.py
+Output:
+  - SFEtailGEV.csv
+  - SFEtailGEV.pdf
+  - SFEtailGEV.png
+Example: "Install requirements.txt and run python SFEtailGEV.py from this folder. The script regenerates the listed outputs."
