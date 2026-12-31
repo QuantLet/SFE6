@@ -1,0 +1,22 @@
+method,step,w1,w2,Q
+gradient descent,0,-0.35,0.15,2.32971
+gradient descent,10,0.266168,0.809369,0.580712
+gradient descent,20,0.689421,0.949393,0.179654
+gradient descent,30,0.878583,1.02627,0.0957654
+gradient descent,40,0.980112,1.08063,0.0693839
+gradient descent,50,1.04698,1.12244,0.0570344
+gradient descent,60,1.09618,1.15629,0.0499538
+stochastic gradient descent,0,-0.35,0.15,2.32971
+stochastic gradient descent,10,0.233393,0.760252,0.641017
+stochastic gradient descent,20,0.582677,0.946314,0.2464
+stochastic gradient descent,30,0.833002,1.02235,0.109046
+stochastic gradient descent,40,0.91235,1.05647,0.084361
+stochastic gradient descent,50,0.965771,1.08327,0.0714682
+stochastic gradient descent,60,1.02136,1.11468,0.0606653
+Adam,0,-0.35,0.15,2.32971
+Adam,10,0.447193,0.915113,0.364079
+Adam,20,1.09009,1.33755,0.043638
+Adam,30,1.41211,1.51608,0.0283918
+Adam,40,1.54958,1.59148,0.0267575
+Adam,50,1.60778,1.62435,0.0263602
+Adam,60,1.6336,1.64007,0.0262172

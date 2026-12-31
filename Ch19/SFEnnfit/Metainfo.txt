@@ -1,0 +1,12 @@
+Name of QuantLet: SFEnnfit
+Published in: "Statistics of Financial Markets"
+Description: "Bias and variance of network estimates of a regression function; data and network functions of the chapter (Figure 19.10)."
+Keywords: "neural network, nonparametric regression, bias, variance, early stopping, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEnnfit.py
+Output:
+  - SFEnnfit.csv
+  - SFEnnfit.pdf
+  - SFEnnfit.png
+Example: "Install requirements.txt and run python SFEnnfit.py from this folder. The script regenerates the listed outputs."

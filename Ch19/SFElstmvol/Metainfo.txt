@@ -1,0 +1,12 @@
+Name of QuantLet: SFElstmvol
+Published in: "Statistics of Financial Markets"
+Description: "Forecasts of the realised variance of bitcoin with linear regressions, feedforward and LSTM networks (Table 19.2, Figure 19.18)."
+Keywords: "realised variance, HAR regression, LSTM, bitcoin, forecast comparison, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFElstmvol.py
+Output:
+  - SFElstmvol.csv
+  - SFElstmvol.pdf
+  - SFElstmvol.png
+Example: "Install requirements.txt and run python SFElstmvol.py from this folder. The script regenerates the listed outputs."

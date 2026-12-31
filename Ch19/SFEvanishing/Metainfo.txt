@@ -1,0 +1,12 @@
+Name of QuantLet: SFEvanishing
+Published in: "Statistics of Financial Markets"
+Description: "Vanishing and exploding gradients of recurrent networks and memory of an LSTM network (Figure 19.16)."
+Keywords: "vanishing gradients, recurrent network, LSTM, forget gate, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEvanishing.py
+Output:
+  - SFEvanishing.csv
+  - SFEvanishing.pdf
+  - SFEvanishing.png
+Example: "Install requirements.txt and run python SFEvanishing.py from this folder. The script regenerates the listed outputs."

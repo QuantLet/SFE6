@@ -1,0 +1,12 @@
+Name of QuantLet: SFEdescgrad
+Published in: "Statistics of Financial Markets"
+Description: "Paths of gradient descent, stochastic gradient descent and Adam on the error surface of a neuron (Figure 19.9)."
+Keywords: "gradient descent, stochastic gradient descent, Adam, backpropagation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEdescgrad.py
+Output:
+  - SFEdescgrad.csv
+  - SFEdescgrad.pdf
+  - SFEdescgrad.png
+Example: "Install requirements.txt and run python SFEdescgrad.py from this folder. The script regenerates the listed outputs."

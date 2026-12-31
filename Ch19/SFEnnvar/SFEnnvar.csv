@@ -1,0 +1,25 @@
+series,alpha,model,exceedances,p_coverage,check_loss_x100,dm_against_garch_empirical
+BMW,0.01,"GARCH, normal",68,0.00644917,6.62266,1.42774
+BMW,0.01,"GARCH, empirical",62,0.0526982,6.54272,nan
+BMW,0.01,"network, normal",78,6.75451e-05,6.71004,0.937081
+BMW,0.01,"network, empirical",67,0.00947015,6.63722,0.526171
+BMW,0.01,linear quantile,61,0.0712576,6.38788,-1.48188
+BMW,0.01,quantile network,68,0.00644917,6.67552,0.736423
+BMW,0.05,"GARCH, normal",216,0.103387,20.9561,0.629507
+BMW,0.05,"GARCH, empirical",238,0.88404,20.9331,nan
+BMW,0.05,"network, normal",210,0.0412342,20.9698,0.223041
+BMW,0.05,"network, empirical",246,0.702087,20.9526,0.113716
+BMW,0.05,linear quantile,236,0.780391,20.8928,-0.353149
+BMW,0.05,quantile network,245,0.751425,21.0224,0.52567
+S&P 500,0.01,"GARCH, normal",104,1.19773e-12,4.01547,2.65806
+S&P 500,0.01,"GARCH, empirical",71,0.00147099,3.84565,nan
+S&P 500,0.01,"network, normal",99,6.06501e-11,4.28612,1.67945
+S&P 500,0.01,"network, empirical",70,0.00226856,4.12161,1.18176
+S&P 500,0.01,linear quantile,62,0.0447058,3.99407,0.811961
+S&P 500,0.01,quantile network,74,0.000370965,4.45162,1.65541
+S&P 500,0.05,"GARCH, normal",260,0.147255,13.0779,-0.506295
+S&P 500,0.05,"GARCH, empirical",249,0.463548,13.0836,nan
+S&P 500,0.05,"network, normal",271,0.0310815,13.1196,0.145886
+S&P 500,0.05,"network, empirical",248,0.50451,13.1052,0.0890416
+S&P 500,0.05,linear quantile,245,0.638297,12.7438,-3.07166
+S&P 500,0.05,quantile network,253,0.319921,13.3477,0.884548

@@ -1,0 +1,46 @@
+case,lag,value
+"RNN, scale 0.7",1,1.14408
+"RNN, scale 0.7",10,0.0154013
+"RNN, scale 0.7",20,4.98916e-05
+"RNN, scale 0.7",40,6.23478e-10
+"RNN, scale 0.7",60,2.92312e-14
+"RNN, scale 1.1",1,1.69378
+"RNN, scale 1.1",10,0.606659
+"RNN, scale 1.1",20,0.0683071
+"RNN, scale 1.1",40,0.00075333
+"RNN, scale 1.1",60,1.48747e-05
+"RNN, scale 2",1,2.64533
+"RNN, scale 2",10,7.97004
+"RNN, scale 2",20,19.1566
+"RNN, scale 2",40,75.5467
+"RNN, scale 2",60,323.561
+"LSTM, forget bias 1",1,0.887106
+"LSTM, forget bias 1",10,0.0781944
+"LSTM, forget bias 1",20,0.00409114
+"LSTM, forget bias 1",40,7.84657e-06
+"LSTM, forget bias 1",60,1.45993e-08
+"LSTM, forget bias 5",1,0.997675
+"LSTM, forget bias 5",10,0.947477
+"LSTM, forget bias 5",20,0.88916
+"LSTM, forget bias 5",40,0.774134
+"LSTM, forget bias 5",60,0.673102
+"accuracy LSTM, forget bias 1",5,0.999812
+"accuracy LSTM, forget bias 1",10,1
+"accuracy LSTM, forget bias 1",20,0.939125
+"accuracy LSTM, forget bias 1",40,0.995812
+"accuracy LSTM, forget bias 1",80,0.561312
+"accuracy LSTM, forget bias 5",5,0.999938
+"accuracy LSTM, forget bias 5",10,1
+"accuracy LSTM, forget bias 5",20,0.999875
+"accuracy LSTM, forget bias 5",40,0.999812
+"accuracy LSTM, forget bias 5",80,0.989938
+"accuracy RNN, scale 0.7",5,1
+"accuracy RNN, scale 0.7",10,1
+"accuracy RNN, scale 0.7",20,0.992437
+"accuracy RNN, scale 0.7",40,0.872375
+"accuracy RNN, scale 0.7",80,0.625875
+"accuracy RNN, scale 1.1",5,1
+"accuracy RNN, scale 1.1",10,1
+"accuracy RNN, scale 1.1",20,0.999875
+"accuracy RNN, scale 1.1",40,0.961
+"accuracy RNN, scale 1.1",80,0.767687

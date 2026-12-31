@@ -1,0 +1,12 @@
+Name of QuantLet: SFEnnvar
+Published in: "Statistics of Financial Markets"
+Description: "Value at Risk with neural networks and quantile regression: backtest for BMW and the S&P 500 (Table 19.5, Figure 19.22)."
+Keywords: "Value at Risk, quantile regression, neural network, backtesting, GARCH, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEnnvar.py
+Output:
+  - SFEnnvar.csv
+  - SFEnnvar.pdf
+  - SFEnnvar.png
+Example: "Install requirements.txt and run python SFEnnvar.py from this folder. The script regenerates the listed outputs."

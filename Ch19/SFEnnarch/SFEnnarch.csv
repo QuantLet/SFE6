@@ -1,0 +1,6 @@
+estimator,negative_in_percent,gaussian_loss,dm_against_garch,realised_over_forecast
+difference,0.811823,3.11268,4.15151,1.15311
+residuals,0.603664,3.09077,4.06837,1.15092
+likelihood,0,2.26816,4.48649,1.02492
+memory,0,2.16436,-0.0363103,1.03857
+GARCH,0,2.16471,nan,0.981637

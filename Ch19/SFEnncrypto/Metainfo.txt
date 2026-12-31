@@ -1,0 +1,15 @@
+Name of QuantLet: SFEnncrypto
+Published in: "Statistics of Financial Markets"
+Description: "Trading strategies with neural networks for eight cryptocurrencies, 2016-2026, and selection of the best of 80 networks (Table 19.3, Figures 19.19 and 19.20)."
+Keywords: "cryptocurrency, trading strategy, recurrent network, LSTM, selection bias, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEnncrypto.py
+Output:
+  - SFEnncrypto.csv
+  - SFEnncrypto1.pdf
+  - SFEnncrypto1.png
+  - SFEnncrypto2.pdf
+  - SFEnncrypto2.png
+  - selection.csv
+Example: "Install requirements.txt and run python SFEnncrypto.py from this folder. The script regenerates the listed outputs."

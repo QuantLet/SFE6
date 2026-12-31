@@ -1,0 +1,12 @@
+Name of QuantLet: SFEerrorsurf
+Published in: "Statistics of Financial Markets"
+Description: "Error surface of a single neuron for the OR function with threshold and logistic activation function (Figure 19.4)."
+Keywords: "perceptron, activation function, error surface, least squares, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEerrorsurf.py
+Output:
+  - SFEerrorsurf.csv
+  - SFEerrorsurf.pdf
+  - SFEerrorsurf.png
+Example: "Install requirements.txt and run python SFEerrorsurf.py from this folder. The script regenerates the listed outputs."

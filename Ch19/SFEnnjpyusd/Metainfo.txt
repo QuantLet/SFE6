@@ -1,0 +1,12 @@
+Name of QuantLet: SFEnnjpyusd
+Published in: "Statistics of Financial Markets"
+Description: "Forecasts of the exchange rate JPY/USD with neural networks: levels against returns (Table 19.1, Figure 19.17)."
+Keywords: "exchange rate, random walk, forecast, neural network, Diebold-Mariano test, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEnnjpyusd.py
+Output:
+  - SFEnnjpyusd.csv
+  - SFEnnjpyusd.pdf
+  - SFEnnjpyusd.png
+Example: "Install requirements.txt and run python SFEnnjpyusd.py from this folder. The script regenerates the listed outputs."

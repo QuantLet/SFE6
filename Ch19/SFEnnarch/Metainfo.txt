@@ -1,0 +1,12 @@
+Name of QuantLet: SFEnnarch
+Published in: "Statistics of Financial Markets"
+Description: "Conditional volatility of BMW with neural networks and GARCH (Table 19.4, Figure 19.21)."
+Keywords: "conditional variance, neural network, GARCH, quasi likelihood, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEnnarch.py
+Output:
+  - SFEnnarch.csv
+  - SFEnnarch.pdf
+  - SFEnnarch.png
+Example: "Install requirements.txt and run python SFEnnarch.py from this folder. The script regenerates the listed outputs."
