@@ -1,0 +1,10 @@
+Name of QuantLet: SFEVolaPCA
+Published in: "Statistics of Financial Markets"
+Description: "Principal components of the term structure of implied volatilities; data and functions of the chapter (Tables 20.2 and 20.3)."
+Keywords: "principal components, explained variance, VDAX, VSTOXX, VIX, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEVolaPCA.py
+Output:
+  - SFEVolaPCA.csv
+Example: "Install requirements.txt and run python SFEVolaPCA.py from this folder. The script regenerates the listed outputs."

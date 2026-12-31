@@ -1,0 +1,12 @@
+Name of QuantLet: SFEvolaStability
+Published in: "Statistics of Financial Markets"
+Description: "Stability of the principal components of implied volatilities: tests of eigenvalues and rolling windows (Table 20.4, Figure 20.4)."
+Keywords: "principal components, eigenvalues, stationary bootstrap, kurtosis, stability, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEvolaStability.py
+Output:
+  - SFEvolaStability.csv
+  - SFEvolaStability.pdf
+  - SFEvolaStability.png
+Example: "Install requirements.txt and run python SFEvolaStability.py from this folder. The script regenerates the listed outputs."

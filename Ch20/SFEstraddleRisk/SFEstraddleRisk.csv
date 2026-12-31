@@ -1,0 +1,7 @@
+portfolio,terms_up_to,r2_pct
+equal,vega,75.602096
+equal,"delta, gamma, theta, rho",96.236432
+equal,"vanna, volga",96.064793
+gamma,vega,95.18791
+gamma,"delta, gamma, theta, rho",99.918088
+gamma,"vanna, volga",99.906057

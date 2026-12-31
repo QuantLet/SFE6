@@ -1,0 +1,12 @@
+Name of QuantLet: SFEstraddleRisk
+Published in: "Statistics of Financial Markets"
+Description: "Daily profit and loss of straddle portfolios: full valuation and Taylor approximations (Table 20.5, Figure 20.5)."
+Keywords: "straddle, calendar spread, gamma, vega, Taylor approximation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEstraddleRisk.py
+Output:
+  - SFEstraddleRisk.csv
+  - SFEstraddleRisk.pdf
+  - SFEstraddleRisk.png
+Example: "Install requirements.txt and run python SFEstraddleRisk.py from this folder. The script regenerates the listed outputs."

@@ -1,0 +1,12 @@
+Name of QuantLet: SFEvolaBacktest
+Published in: "Statistics of Financial Markets"
+Description: "Backtest of the 99% VaR and the Maximum Loss of volatility portfolios (Table 20.7, Figure 20.7)."
+Keywords: "Value at Risk, Maximum Loss, backtesting, filtered historical simulation, VIX, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEvolaBacktest.py
+Output:
+  - SFEvolaBacktest.csv
+  - SFEvolaBacktest.pdf
+  - SFEvolaBacktest.png
+Example: "Install requirements.txt and run python SFEvolaBacktest.py from this folder. The script regenerates the listed outputs."

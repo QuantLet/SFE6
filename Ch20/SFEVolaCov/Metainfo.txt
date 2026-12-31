@@ -1,0 +1,11 @@
+Name of QuantLet: SFEVolaCov
+Published in: "Statistics of Financial Markets"
+Description: "Covariance matrix of the first differences of the VDAX sub-indices and unit root tests (Table 20.1)."
+Keywords: "covariance matrix, VDAX, unit root test, ADF test, KPSS test, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEVolaCov.py
+Output:
+  - SFEVolaCov.csv
+  - SFEVolaCov_tests.csv
+Example: "Install requirements.txt and run python SFEVolaCov.py from this folder. The script regenerates the listed outputs."

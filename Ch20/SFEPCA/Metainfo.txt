@@ -1,0 +1,12 @@
+Name of QuantLet: SFEPCA
+Published in: "Statistics of Financial Markets"
+Description: "Loadings of the first three principal components of the changes of implied volatilities (Figure 20.3)."
+Keywords: "principal components, factor loadings, VDAX, VIX, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEPCA.py
+Output:
+  - SFEPCA.csv
+  - SFEPCA.pdf
+  - SFEPCA.png
+Example: "Install requirements.txt and run python SFEPCA.py from this folder. The script regenerates the listed outputs."

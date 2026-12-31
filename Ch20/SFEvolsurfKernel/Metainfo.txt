@@ -1,0 +1,12 @@
+Name of QuantLet: SFEvolsurfKernel
+Published in: "Statistics of Financial Markets"
+Description: "Implied volatility surfaces of DAX and bitcoin options, local linear smoothing (Figure 20.1)."
+Keywords: "implied volatility surface, smile, skew, local linear estimator, cross-validation, Python"
+Author: "Daniel Traian Pele"
+Date: "2026-12-31"
+Code: SFEvolsurfKernel.py
+Output:
+  - SFEvolsurfKernel.csv
+  - SFEvolsurfKernel.pdf
+  - SFEvolsurfKernel.png
+Example: "Install requirements.txt and run python SFEvolsurfKernel.py from this folder. The script regenerates the listed outputs."

@@ -1,0 +1,37 @@
+portfolio,model,exceedances,p_coverage,mean_loss_over_var,mean_var
+"parallel, long","VaR, 2",28,0.218521,1.240401,8.326916
+"parallel, long","VaR, 5",28,0.218521,1.239805,8.334073
+"parallel, long","EWMA, 5",16,0.000304,1.213088,8.179076
+"parallel, long",historical,45,0.103357,1.268514,7.527313
+"parallel, long",filtered,41,0.320174,1.200898,7.004379
+"parallel, long","ML, 2",6,0.0,1.28415,10.862939
+"parallel, short","VaR, 2",88,0.0,1.726383,8.326916
+"parallel, short","VaR, 5",88,0.0,1.724779,8.334073
+"parallel, short","EWMA, 5",116,0.0,1.701842,8.179076
+"parallel, short",historical,40,0.405274,1.656443,12.679084
+"parallel, short",filtered,44,0.141032,1.58382,13.511175
+"parallel, short","ML, 2",52,0.007025,1.629409,10.862939
+"calendar, long","VaR, 2",29,0.294289,1.307485,2.153923
+"calendar, long","VaR, 5",22,0.01784,1.328942,2.302131
+"calendar, long","EWMA, 5",19,0.002931,1.360385,2.369262
+"calendar, long",historical,52,0.007025,1.282767,1.964424
+"calendar, long",filtered,49,0.024782,1.277338,1.977798
+"calendar, long","ML, 2",10,1e-06,1.305786,2.809916
+"calendar, short","VaR, 2",124,0.0,1.739425,2.153923
+"calendar, short","VaR, 5",107,0.0,1.709747,2.302131
+"calendar, short","EWMA, 5",125,0.0,1.696638,2.369262
+"calendar, short",historical,43,0.188873,1.701366,3.506953
+"calendar, short",filtered,49,0.024782,1.547513,4.041406
+"calendar, short","ML, 2",74,0.0,1.648728,2.809916
+"butterfly, long","VaR, 2",161,0.0,1.350514,0.596465
+"butterfly, long","VaR, 5",35,0.998644,1.224861,0.8978
+"butterfly, long","EWMA, 5",33,0.732829,1.180559,0.893504
+"butterfly, long",historical,44,0.141032,1.29707,0.860066
+"butterfly, long",filtered,38,0.613974,1.204494,0.877526
+"butterfly, long","ML, 2",74,0.0,1.24784,0.778123
+"butterfly, short","VaR, 2",289,0.0,1.704166,0.596465
+"butterfly, short","VaR, 5",96,0.0,1.525598,0.8978
+"butterfly, short","EWMA, 5",104,0.0,1.552147,0.893504
+"butterfly, short",historical,49,0.024782,1.50961,1.194648
+"butterfly, short",filtered,53,0.004456,1.51511,1.301819
+"butterfly, short","ML, 2",173,0.0,1.59938,0.778123
